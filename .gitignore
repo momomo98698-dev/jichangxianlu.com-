@@ -1,0 +1,13 @@
+node_modules/
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+private-release/
+screenshots/
+test-results/
+playwright-report/
+.DS_Store
+*.log
+.env
+.env.*
+*.zip
+private/

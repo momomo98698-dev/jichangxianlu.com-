@@ -1,0 +1,296 @@
+{
+  "generatedAt": "2026-12-31",
+  "sourceConfirmedOn": "2026-12-27",
+  "research1": {
+    "title": "79家机场品牌资料中的线路类型与技术术语分布",
+    "methodology": "基于项目方核实通过版 V5.0 第13区，按行首【JC-三位数字】切分 79 个品牌原件，不区分大小写匹配，单品牌单分类仅计一次，保留交集不加总。仅反映原文文本提及，不代表真实采用率、市场份额或质量排行。",
+    "metrics": {
+      "denominator": 79,
+      "iepl": 28,
+      "iplc": 27,
+      "bgp": 11,
+      "ieplOrIplc": 40,
+      "ieplIplcOrBgp": 41,
+      "allRouteTerms": 42,
+      "ieplAndIplcOverlap": 15,
+      "directMention": 4,
+      "relayMention": 4,
+      "noMention": 37
+    },
+    "diffsFromExpected": [],
+    "recalculationMatched": true,
+    "evidenceTierDistribution": {
+      "套餐/宣传声明提及（未独立实测）": 24,
+      "原文提及（未独立实测）": 9,
+      "未提及线路术语": 37,
+      "仅为问题或词条": 1,
+      "补充资料提及（未独立实测）": 8
+    }
+  },
+  "research2": {
+    "title": "同付款周期与同币种的线路资料与套餐成本分布",
+    "conclusionBoundary": "不同品牌套餐的流量额度、重置规则、节点倍率、速率限制与地区覆盖口径差异较大，资料中亦无统一独立实测验证；因此本分组仅提供报价分布参考，资料不足以推导出统一的「专线溢价系数」。",
+    "excludedFromStats": [
+      "JC-034 全部 18 条历史记录",
+      "14 条双值冲突未拆价记录",
+      "1 条补差记录与 1 条免费资格记录",
+      "display_only 定制展示价"
+    ],
+    "groups": [
+      {
+        "currency": "元",
+        "period": "10天",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 1,
+        "minAmount": 9.8,
+        "medianAmount": 9.8,
+        "maxAmount": 9.8
+      },
+      {
+        "currency": "元",
+        "period": "186天",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 2,
+        "minAmount": 378,
+        "medianAmount": 500.85,
+        "maxAmount": 623.7
+      },
+      {
+        "currency": "元",
+        "period": "1天",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 1,
+        "minAmount": 1,
+        "medianAmount": 1,
+        "maxAmount": 1
+      },
+      {
+        "currency": "元",
+        "period": "30天",
+        "routeGroup": "提及BGP/直连/中转",
+        "offerCount": 3,
+        "minAmount": 11.8,
+        "medianAmount": 22.8,
+        "maxAmount": 41.8
+      },
+      {
+        "currency": "元",
+        "period": "31天",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 2,
+        "minAmount": 74.55,
+        "medianAmount": 98.94,
+        "maxAmount": 123.33
+      },
+      {
+        "currency": "元",
+        "period": "372天",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 2,
+        "minAmount": 655.2,
+        "medianAmount": 906.36,
+        "maxAmount": 1157.52
+      },
+      {
+        "currency": "元",
+        "period": "90天",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 3,
+        "minAmount": 297,
+        "medianAmount": 327,
+        "maxAmount": 357
+      },
+      {
+        "currency": "元",
+        "period": "92天",
+        "routeGroup": "提及BGP/直连/中转",
+        "offerCount": 2,
+        "minAmount": 18.8,
+        "medianAmount": 73.4,
+        "maxAmount": 128
+      },
+      {
+        "currency": "元",
+        "period": "三年",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 5,
+        "minAmount": 35,
+        "medianAmount": 280,
+        "maxAmount": 888
+      },
+      {
+        "currency": "元",
+        "period": "两年",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 4,
+        "minAmount": 25,
+        "medianAmount": 143.5,
+        "maxAmount": 860
+      },
+      {
+        "currency": "元",
+        "period": "半年",
+        "routeGroup": "提及IEPL或IPLC",
+        "offerCount": 17,
+        "minAmount": 98,
+        "medianAmount": 288,
+        "maxAmount": 1260
+      },
+      {
+        "currency": "元",
+        "period": "半年",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 33,
+        "minAmount": 18,
+        "medianAmount": 175.8,
+        "maxAmount": 996
+      },
+      {
+        "currency": "元",
+        "period": "季",
+        "routeGroup": "提及IEPL或IPLC",
+        "offerCount": 22,
+        "minAmount": 23,
+        "medianAmount": 101.44,
+        "maxAmount": 658
+      },
+      {
+        "currency": "元",
+        "period": "季",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 47,
+        "minAmount": 12,
+        "medianAmount": 93.8,
+        "maxAmount": 2895
+      },
+      {
+        "currency": "元",
+        "period": "年",
+        "routeGroup": "提及BGP/直连/中转",
+        "offerCount": 1,
+        "minAmount": 19.8,
+        "medianAmount": 19.8,
+        "maxAmount": 19.8
+      },
+      {
+        "currency": "元",
+        "period": "年",
+        "routeGroup": "提及IEPL或IPLC",
+        "offerCount": 59,
+        "minAmount": 12,
+        "medianAmount": 99,
+        "maxAmount": 2426
+      },
+      {
+        "currency": "元",
+        "period": "年",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 62,
+        "minAmount": 13,
+        "medianAmount": 244.94,
+        "maxAmount": 1970
+      },
+      {
+        "currency": "元",
+        "period": "月",
+        "routeGroup": "提及BGP/直连/中转",
+        "offerCount": 11,
+        "minAmount": 5,
+        "medianAmount": 38.88,
+        "maxAmount": 512
+      },
+      {
+        "currency": "元",
+        "period": "月",
+        "routeGroup": "提及IEPL或IPLC",
+        "offerCount": 135,
+        "minAmount": 10,
+        "medianAmount": 50,
+        "maxAmount": 680
+      },
+      {
+        "currency": "元",
+        "period": "月",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 114,
+        "minAmount": 2,
+        "medianAmount": 29.89,
+        "maxAmount": 1024.9
+      },
+      {
+        "currency": "元",
+        "period": "次",
+        "routeGroup": "提及BGP/直连/中转",
+        "offerCount": 7,
+        "minAmount": 58.88,
+        "medianAmount": 188.88,
+        "maxAmount": 648
+      },
+      {
+        "currency": "元",
+        "period": "次",
+        "routeGroup": "提及IEPL或IPLC",
+        "offerCount": 63,
+        "minAmount": 1,
+        "medianAmount": 200,
+        "maxAmount": 1099
+      },
+      {
+        "currency": "元",
+        "period": "次",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 61,
+        "minAmount": 1,
+        "medianAmount": 99,
+        "maxAmount": 1500
+      },
+      {
+        "currency": "美元",
+        "period": "季",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 3,
+        "minAmount": 2.7,
+        "medianAmount": 5.4,
+        "maxAmount": 8.1
+      },
+      {
+        "currency": "美元",
+        "period": "年",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 3,
+        "minAmount": 9.6,
+        "medianAmount": 19.2,
+        "maxAmount": 28.8
+      },
+      {
+        "currency": "美元",
+        "period": "月",
+        "routeGroup": "提及IEPL或IPLC",
+        "offerCount": 19,
+        "minAmount": 5.88,
+        "medianAmount": 34.99,
+        "maxAmount": 279.99
+      },
+      {
+        "currency": "美元",
+        "period": "月",
+        "routeGroup": "资料未提及线路术语",
+        "offerCount": 3,
+        "minAmount": 1,
+        "medianAmount": 2,
+        "maxAmount": 3
+      }
+    ]
+  },
+  "research3": {
+    "status": "未测试",
+    "authorizationState": "未取得自有或明确授权网络环境实测样本",
+    "plannedSamples": 0,
+    "validExecuted": 0,
+    "success": 0,
+    "fail": 0,
+    "notExecuted": 0,
+    "successRatePct": null,
+    "note": "按工程授权边界，本期交付完整测试方法、本地输入模板、复算程序与隔离测试用例；公开结果显示未测试，严禁虚构历史与晚高峰监测记录。"
+  }
+}

@@ -1,0 +1,174 @@
+[
+  {
+    "issueId": "D-JC-007-P02",
+    "subject": "JC-007-P02",
+    "fields": [
+      "price"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "D-JC-007-P03",
+    "subject": "JC-007-P03",
+    "fields": [
+      "quota"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "D-JC-007-P04",
+    "subject": "JC-007-P04",
+    "fields": [
+      "quota"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "D-JC-007-P05",
+    "subject": "JC-007-P05",
+    "fields": [
+      "quota"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "D-JC-007-P07",
+    "subject": "JC-007-P07",
+    "fields": [
+      "price"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "D-JC-008-P03",
+    "subject": "JC-008-P03",
+    "fields": [
+      "quota"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "D-JC-008-P04",
+    "subject": "JC-008-P04",
+    "fields": [
+      "quota"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "D-JC-022-P09",
+    "subject": "JC-022-P09",
+    "fields": [
+      "price",
+      "quota"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "D-JC-022-P10",
+    "subject": "JC-022-P10",
+    "fields": [
+      "price"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "D-JC-023-P04",
+    "subject": "JC-023-P04",
+    "fields": [
+      "quota"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "D-JC-025-P01",
+    "subject": "JC-025-P01",
+    "fields": [
+      "quota"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "D-JC-030-P02",
+    "subject": "JC-030-P02",
+    "fields": [
+      "quota"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "D-JC-030-P04",
+    "subject": "JC-030-P04",
+    "fields": [
+      "quota"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "D-JC-030-P11",
+    "subject": "JC-030-P11",
+    "fields": [
+      "quota"
+    ],
+    "reason": "原卡片与详情存在双值，见 PLANS 原始字段",
+    "resolution": "保留两值，待同条件证据确认；本行不拆报价、不入自动比较"
+  },
+  {
+    "issueId": "R-JC-014",
+    "subject": "JC-014",
+    "reason": "年份 2023 与 2022 并存，未定前不计算经营年限"
+  },
+  {
+    "issueId": "R-JC-013-P06",
+    "subject": "JC-013-P06",
+    "reason": "30GB 刷新周期未知，不得乘十二"
+  },
+  {
+    "issueId": "R-JC-017-P07",
+    "subject": "JC-017-P07",
+    "reason": "补差非独立套餐"
+  },
+  {
+    "issueId": "R-JC-015-P07",
+    "subject": "JC-015-P07",
+    "reason": "免费资格须另核，额度未知"
+  },
+  {
+    "issueId": "R-JC-034",
+    "subject": "JC-034",
+    "reason": "18 行仅作历史，推广资格不证明在售"
+  },
+  {
+    "issueId": "R-JC-010-P07",
+    "subject": "JC-010-P07",
+    "reason": "定制页 0GB 不推为真实额度"
+  },
+  {
+    "issueId": "R-JC-033-P06",
+    "subject": "JC-033-P06",
+    "reason": "有效期需确认"
+  },
+  {
+    "issueId": "R-JC-054",
+    "subject": "JC-054",
+    "reason": "设备字段分歧，不作确定承诺"
+  },
+  {
+    "issueId": "R-JC-055",
+    "subject": "JC-055",
+    "reason": "零元展示不推为免费权益"
+  }
+]

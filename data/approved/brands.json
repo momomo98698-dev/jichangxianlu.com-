@@ -1,0 +1,3019 @@
+[
+  {
+    "brandId": "JC-001",
+    "name": "光速云",
+    "sourceOrder": 1,
+    "planRowCount": 7,
+    "offerCount": 7,
+    "conflictPlanCount": 0,
+    "periods": [
+      "次",
+      "年",
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/guangsuyun/",
+    "hasDedicatedPage": true,
+    "disposition": "独立档案",
+    "researchTopic": "年付轻量与永久总量",
+    "summary": "光速云的年付轻量B版每月刷新额度，永久C套餐则扣减同一份247GB总量。选购时先看用量是否集中在少数月份。",
+    "routeExcerpt": "线路与速度：全 IEPL，单节点标称峰值 2.5 Gbps。页面另标注节点不限速、晚高峰不限速。",
+    "deviceExcerpt": "流量与设备：全节点 1 倍计费，不限设备数量。",
+    "regionExcerpt": "节点范围：见下方常规地区清单，台湾 ×5、马来西亚 ×2。",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-002",
+    "name": "暮光加速",
+    "sourceOrder": 2,
+    "planRowCount": 9,
+    "offerCount": 9,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC",
+      "BGP"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/twilight/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "定制带宽与整包额度",
+    "summary": "暮光加速同时提供常规订阅、三款不限时包和独享节点。定制档的费用包含独立带宽及公网IP，单看每GB成本不便比较。",
+    "routeExcerpt": "线路与带宽：全 IPLC，标称单节点峰值最高 2.5 Gbps，全节点 1 倍计费，晚高峰不限速。",
+    "deviceExcerpt": "设备与服务：不限制同时使用的客户端数量，页面列出客服支持。协议未注明。",
+    "regionExcerpt": "未提取到独立依据，待查原件",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-003",
+    "name": "飞猫云",
+    "sourceOrder": 3,
+    "planRowCount": 7,
+    "offerCount": 7,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IPLC"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/flycat/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "学生版与手动重置",
+    "summary": "飞猫云学生版适合月用量在50GB以内的用户。不限时套餐提供1000GB总量，手动重置需另付612元。",
+    "routeExcerpt": "线路与设备：全 IPLC，页面标注最高 2.5 Gbps、所有节点 1 倍计费、高峰时段不降速，不限制设备连接数量，支持多端同时登录。",
+    "deviceExcerpt": "线路与设备：全 IPLC，页面标注最高 2.5 Gbps、所有节点 1 倍计费、高峰时段不降速，不限制设备连接数量，支持多端同时登录。",
+    "regionExcerpt": "节点范围：见下方节点说明不限时套餐专属清单。",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-004",
+    "name": "微风网络",
+    "sourceOrder": 4,
+    "planRowCount": 7,
+    "offerCount": 7,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/breezenet/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "相近首付与不同周期",
+    "summary": "微风网络把按月使用的套餐和一次性流量包分开。清风年费99元，微风不限时包100元，两者付款接近，流量规则不同。",
+    "routeExcerpt": "线路与设备：全 IPLC 专线，页面标注低延迟、高速率、不限速、不限制设备同时接入。",
+    "deviceExcerpt": "线路与设备：全 IPLC 专线，页面标注低延迟、高速率、不限速、不限制设备同时接入。",
+    "regionExcerpt": "未提取到独立依据，待查原件",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-005",
+    "name": "大佬云",
+    "sourceOrder": 5,
+    "planRowCount": 8,
+    "offerCount": 8,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/dalaoyun/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "两档年付额度",
+    "summary": "大佬云的两个年付包分别提供每月60GB和120GB。需要按月付款时，可以从财云福利版开始比较。",
+    "routeExcerpt": "线路：全IPLC专线，单节点标称峰值最高2.5Gbps",
+    "deviceExcerpt": "设备：不限设备同时在线；页面标注不限速",
+    "regionExcerpt": "节点：香港×20、台湾×10、日本×10、新加坡×10，其他地区待确认",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-006",
+    "name": "星岛梦",
+    "sourceOrder": 6,
+    "planRowCount": 9,
+    "offerCount": 9,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC"
+    ],
+    "routeEvidenceTier": "原文提及（未独立实测）",
+    "candidatePath": "/brands/xingdaomeng/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "30天刷新与手动重置",
+    "summary": "星岛梦既有每30天刷新的周期套餐，也有支持手动重置的一次性流量包。美国家宽定制面向需要固定地区IP的用户。",
+    "routeExcerpt": "线路：IPLC，标称峰值2.5Gbps",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：香港×20、台湾×10、日本×10、新加坡×10、美国×10、韩国×2、阿联酋×2等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-007",
+    "name": "极连云",
+    "sourceOrder": 7,
+    "planRowCount": 8,
+    "offerCount": 3,
+    "conflictPlanCount": 5,
+    "periods": [
+      "年",
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/jilianyun/",
+    "hasDedicatedPage": true,
+    "disposition": "待补证",
+    "researchTopic": "卡片与详情差异",
+    "summary": "极连云的部分套餐卡片与详情页额度不一致，购买前应核对订单最终写明的流量和重置费用。",
+    "routeExcerpt": "线路：IPLC专线，标称峰值2.5Gbps",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：香港×20、台湾×10、日本×10、新加坡×10、美国×10等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-008",
+    "name": "速界",
+    "sourceOrder": 8,
+    "planRowCount": 5,
+    "offerCount": 3,
+    "conflictPlanCount": 2,
+    "periods": [
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/speedworld/",
+    "hasDedicatedPage": false,
+    "disposition": "待补证",
+    "researchTopic": "试用与长期折扣",
+    "summary": "速界的单月试用提供50GB，不参加长期折扣。极速版与更高档的多年付折扣不同。",
+    "routeExcerpt": "线路：IPLC专线，标称峰值2.5Gbps",
+    "deviceExcerpt": "设备：不限设备",
+    "regionExcerpt": "节点：品牌列出香港×20、台湾×10、日本×10、新加坡×10、美国×10、韩国×3等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-009",
+    "name": "隐形人",
+    "sourceOrder": 9,
+    "planRowCount": 5,
+    "offerCount": 5,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IPLC",
+      "BGP"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/invisible/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "常规流量与定制带宽",
+    "summary": "隐形人的四档常规订阅覆盖144GB至1600GB，另有独立带宽定制。使用第三方客户端前需先确认是否提供订阅链接。",
+    "routeExcerpt": "线路：多线路优化+全链路专线",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：多国节点，地区未列明",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-010",
+    "name": "U1s1",
+    "sourceOrder": 10,
+    "planRowCount": 7,
+    "offerCount": 7,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "次",
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC",
+      "BGP"
+    ],
+    "routeEvidenceTier": "原文提及（未独立实测）",
+    "candidatePath": "/brands/u1s1/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "288GB总量与周期订阅",
+    "summary": "U1s1的常规订阅和288GB不限时包均标注BGP优化与IEPL出口。定制包需要先确认流量额度。",
+    "routeExcerpt": "线路：BGP+IEPL、SS",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：未注明",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-011",
+    "name": "唯兔云",
+    "sourceOrder": 11,
+    "planRowCount": 9,
+    "offerCount": 9,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "次",
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC",
+      "直连"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/weitu/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "双年付档与总量包",
+    "summary": "唯兔云的两款年付方案分别为45GB和65GB每月。永久不限时系列按总量使用，续费规则单独计算。",
+    "routeExcerpt": "线路：IEPL",
+    "deviceExcerpt": "设备：不限设备",
+    "regionExcerpt": "节点：香港×20、台湾×10、日本×10、新加坡×10、美国×10等，共68个",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-012",
+    "name": "光年梯",
+    "sourceOrder": 12,
+    "planRowCount": 7,
+    "offerCount": 7,
+    "conflictPlanCount": 0,
+    "periods": [
+      "次",
+      "年",
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/guangnianti/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "同价89元的两种账期",
+    "summary": "光年梯有两个89元选项。年付版每月50GB，不限时版共200GB，七款套餐均注明不退款。",
+    "routeExcerpt": "线路：IPLC专线，标称峰值2.5Gbps",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：香港、台湾、日本、新加坡、美国、马来西亚等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-013",
+    "name": "快狸",
+    "sourceOrder": 13,
+    "planRowCount": 6,
+    "offerCount": 6,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "年"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/kuaili/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "年付30GB刷新疑点",
+    "summary": "快狸月付从50GB起。年付30GB档未注明流量刷新周期，不能直接按每月30GB计算全年额度。",
+    "routeExcerpt": "线路：内网穿透专线、VLESS、三网优化",
+    "deviceExcerpt": "设备：未注明",
+    "regionExcerpt": "节点：日本、台湾、美国、香港、新加坡、马来西亚、泰国、德国等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-014",
+    "name": "二猫云",
+    "sourceOrder": 14,
+    "planRowCount": 4,
+    "offerCount": 4,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/ermaoyun/",
+    "hasDedicatedPage": true,
+    "disposition": "待补证",
+    "researchTopic": "运营年份与30天刷新",
+    "summary": "二猫云四款常规套餐均标注IEPL线路和每30天刷新。选档主要看每月用量，以及需要的节点地区。 两份资料分别记为2023年与2022年，尚不能确定开业年份。",
+    "routeExcerpt": "线路：IEPL，标称峰值2.5Gbps",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：香港×20、台湾×5、日本×10、新加坡×10、美国×10",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-015",
+    "name": "Roxi",
+    "sourceOrder": 15,
+    "planRowCount": 7,
+    "offerCount": 6,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "季",
+      "年"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL"
+    ],
+    "routeEvidenceTier": "原文提及（未独立实测）",
+    "candidatePath": "/brands/roxi/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "设备名额与路由器",
+    "summary": "Roxi的VIP和SVIP分别支持3台和5台设备，路由器也占用名额。免费方案按日限额，适合先体验。",
+    "routeExcerpt": "线路：IEPL，标称500M",
+    "deviceExcerpt": "设备：3台（含路由器）",
+    "regionExcerpt": "节点：20多个热门地区",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-016",
+    "name": "小明Cloud",
+    "sourceOrder": 16,
+    "planRowCount": 6,
+    "offerCount": 6,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/xiaoming-cloud/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "365天总量与年付月刷",
+    "summary": "小明Cloud的365天总量包和年付月刷套餐采用不同的扣量规则。多设备用户还要核对同时在线台数。",
+    "routeExcerpt": "线路：三网优化，品牌资料列VLESS",
+    "deviceExcerpt": "设备：3台",
+    "regionExcerpt": "节点：香港、台湾、日本、新加坡、美国等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-017",
+    "name": "无忧链接",
+    "sourceOrder": 17,
+    "planRowCount": 7,
+    "offerCount": 6,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/worryfree/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "补差价与常规订阅",
+    "summary": "无忧链接的常规套餐分为多档IPLC和IEPL线路。差价链接仅供定制补款，不能作为普通套餐单独选购。",
+    "routeExcerpt": "线路：高级IPLC",
+    "deviceExcerpt": "设备：未注明",
+    "regionExcerpt": "节点：未注明",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-018",
+    "name": "Firefly",
+    "sourceOrder": 18,
+    "planRowCount": 6,
+    "offerCount": 6,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IPLC"
+    ],
+    "routeEvidenceTier": "原文提及（未独立实测）",
+    "candidatePath": "/brands/firefly/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "年付重置费用",
+    "summary": "Firefly年付版每月60GB，当月用完可付15元重置。偶尔使用可单独比较100GB不限时包。",
+    "routeExcerpt": "线路：IPLC",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：香港、台湾、日本、新加坡、美国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-019",
+    "name": "宇宙云",
+    "sourceOrder": 19,
+    "planRowCount": 4,
+    "offerCount": 4,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL"
+    ],
+    "routeEvidenceTier": "原文提及（未独立实测）",
+    "candidatePath": "/brands/yuzoucloud/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "月付容量与标称峰值",
+    "summary": "宇宙云四档月付覆盖160GB至1500GB，均按30天刷新。商家标称的单节点峰值不代表个人实际下载速度。",
+    "routeExcerpt": "线路：IEPL，标称峰值2.5Gbps",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：香港×20、台湾×5、日本×10、新加坡×10、美国×10等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-020",
+    "name": "灵猫网络",
+    "sourceOrder": 20,
+    "planRowCount": 10,
+    "offerCount": 10,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "次",
+      "月",
+      "季"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IPLC"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/civetnet/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "同流量跨周期",
+    "summary": "灵猫网络将150GB和300GB分别做成月付、季付和年付方案，适合在同一额度下比较付款周期。",
+    "routeExcerpt": "线路：IPLC专线，标称最高1000Mbps",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：香港、台湾、日本、新加坡、美国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-021",
+    "name": "一翻云",
+    "sourceOrder": 21,
+    "planRowCount": 9,
+    "offerCount": 21,
+    "conflictPlanCount": 0,
+    "periods": [
+      "季",
+      "年",
+      "月",
+      "半年",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/yifanyun/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "季付活动与常规价格",
+    "summary": "一翻云的轻享版季付有常规价和活动价。两者每月同为150GB，选择前需确认活动是否仍可用。",
+    "routeExcerpt": "线路：IEPL专线",
+    "deviceExcerpt": "设备：不限设备",
+    "regionExcerpt": "节点：香港、台湾、日本、新加坡、美国等，标称60+节点",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-022",
+    "name": "SOGO云",
+    "sourceOrder": 22,
+    "planRowCount": 10,
+    "offerCount": 8,
+    "conflictPlanCount": 2,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC",
+      "BGP"
+    ],
+    "routeEvidenceTier": "原文提及（未独立实测）",
+    "candidatePath": "/brands/sogoyun/",
+    "hasDedicatedPage": true,
+    "disposition": "待补证",
+    "researchTopic": "同额度专线权益",
+    "summary": "SOGO云基础版与顶级专线版均为每月150GB，购买前应比较线路权益。两款大容量不限时包的说明与卡片存在差异。",
+    "routeExcerpt": "线路：IPLC，标称峰值2.5Gbps",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：香港×20、台湾×10、日本×10、新加坡×10、美国×10、韩国×2、阿根廷×2等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-023",
+    "name": "可信云",
+    "sourceOrder": 23,
+    "planRowCount": 4,
+    "offerCount": 3,
+    "conflictPlanCount": 1,
+    "periods": [
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/kexinyun/",
+    "hasDedicatedPage": false,
+    "disposition": "待补证",
+    "researchTopic": "旗舰额度冲突",
+    "summary": "可信云的前三档分别提供每月150GB、300GB、600GB。旗舰版的卡片和说明标注不同，需先确认实际额度。",
+    "routeExcerpt": "线路：IEPL专线，单节点标称峰值2.5Gbps",
+    "deviceExcerpt": "设备：不限设备",
+    "regionExcerpt": "节点：品牌列出香港×20、台湾×5、日本×10、新加坡×10、美国×10、马来西亚×2等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-024",
+    "name": "闪跃",
+    "sourceOrder": 24,
+    "planRowCount": 8,
+    "offerCount": 8,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IPLC"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/flashleap/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "优惠适用档位",
+    "summary": "闪跃有两档年付、四档月付和两档不限时包。优惠码仅标注适用于四档常规月付产品。",
+    "routeExcerpt": "线路：IPLC专线",
+    "deviceExcerpt": "设备：未注明",
+    "regionExcerpt": "节点：未注明",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-025",
+    "name": "全球云",
+    "sourceOrder": 25,
+    "planRowCount": 9,
+    "offerCount": 8,
+    "conflictPlanCount": 1,
+    "periods": [
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC",
+      "BGP"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/globalcloud/",
+    "hasDedicatedPage": false,
+    "disposition": "待补证",
+    "researchTopic": "轻量档两种额度",
+    "summary": "全球云的轻量版采用IPLC线路，常规月付采用BGP多线调度。需要独立公网IP可查看独享私人专线节点。 轻量版卡片 59GB/月、详情 60GB/月，不能确定实际额度。",
+    "routeExcerpt": "线路：IPLC专线，标称峰值2.5Gbps",
+    "deviceExcerpt": "设备：未注明",
+    "regionExcerpt": "节点：品牌列出香港×20、台湾×10、日本×10、新加坡×10、美国×10等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-026",
+    "name": "闪电鼠",
+    "sourceOrder": 26,
+    "planRowCount": 8,
+    "offerCount": 8,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/shandianshu/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "带宽与公网IP",
+    "summary": "闪电鼠提供年付小包、常规月付和不限时专线包。独享带宽是否包含独享公网IP，需另行确认。",
+    "routeExcerpt": "线路：IPLC专线，标称峰值2.5Gbps",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：品牌列出香港×20、台湾×10、日本×10、新加坡×10、美国×10等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-027",
+    "name": "云界线",
+    "sourceOrder": 27,
+    "planRowCount": 9,
+    "offerCount": 9,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "BGP"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/yunjiexian/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "首单与后续成本",
+    "summary": "云界线的常规订阅列有首单价格。估算持续使用成本时，应按原价计算后续月份。",
+    "routeExcerpt": "线路：未注明",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：品牌列出香港、台湾、日本、新加坡、美国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-028",
+    "name": "榴莲云",
+    "sourceOrder": 28,
+    "planRowCount": 8,
+    "offerCount": 20,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "季",
+      "半年",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "IPLC"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/liulianyun/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "四种周期与月额度",
+    "summary": "榴莲云的四个常规档位均列出月、季、半年和年付价格。延长付款周期不会提高每月额度。",
+    "routeExcerpt": "线路：IPLC专线，标称峰值2.5Gbps",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：未注明",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-029",
+    "name": "神行加速",
+    "sourceOrder": 29,
+    "planRowCount": 8,
+    "offerCount": 20,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "季",
+      "半年",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "BGP"
+    ],
+    "routeEvidenceTier": "原文提及（未独立实测）",
+    "candidatePath": "/brands/shenxing/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "年付小包与按次总量",
+    "summary": "神行加速提供60GB年付版、四档常规订阅及三档不限时包。多周期方案可以直接比较实际标价。",
+    "routeExcerpt": "线路：BGP三网优化、VLESS",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：品牌列出香港×20、台湾×10、日本×10、新加坡×10、美国等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-030",
+    "name": "环球梯",
+    "sourceOrder": 30,
+    "planRowCount": 11,
+    "offerCount": 8,
+    "conflictPlanCount": 3,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL"
+    ],
+    "routeEvidenceTier": "仅为问题或词条",
+    "candidatePath": "/brands/huanqiuti/",
+    "hasDedicatedPage": true,
+    "disposition": "待补证",
+    "researchTopic": "重置费与额度冲突",
+    "summary": "环球梯的部分周期套餐允许付费重置。轻享、畅游及专线独享包存在两种流量标注，下单前需确认。",
+    "routeExcerpt": "线路：品牌标称高速优化线路",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：未注明",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-031",
+    "name": "梯子云",
+    "sourceOrder": 31,
+    "planRowCount": 9,
+    "offerCount": 9,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL",
+      "BGP",
+      "中转"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/tiziyun/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "中转与企业专线",
+    "summary": "梯子云从基础中转到企业级专线分档。需要专属公网IP时，可重点核对定制专线的交付时间和维护方式。",
+    "routeExcerpt": "线路：未注明",
+    "deviceExcerpt": "设备：不限设备",
+    "regionExcerpt": "节点：未注明",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-032",
+    "name": "灵动云",
+    "sourceOrder": 32,
+    "planRowCount": 9,
+    "offerCount": 9,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL"
+    ],
+    "routeEvidenceTier": "原文提及（未独立实测）",
+    "candidatePath": "/brands/lingdongcloud/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "线路优先级与实测",
+    "summary": "灵动云的常规订阅每月100GB至1500GB，另有三档不限时流量包。飞云档标注较高线路优先级。",
+    "routeExcerpt": "线路：IEPL优化线路、SS",
+    "deviceExcerpt": "设备：不限设备，标称不限速",
+    "regionExcerpt": "节点：品牌列出香港、台湾、日本、新加坡、美国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-033",
+    "name": "浪网（WaveNet）",
+    "sourceOrder": 33,
+    "planRowCount": 9,
+    "offerCount": 9,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IPLC",
+      "BGP"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/wavenet/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "年付与月付线路差别",
+    "summary": "浪网（WaveNet）年付标准版采用IPLC，常规月付采用BGP调度。小流量包的设备数和有效期需要单独确认。",
+    "routeExcerpt": "线路：IPLC专线，标称峰值2.5Gbps",
+    "deviceExcerpt": "设备：未注明",
+    "regionExcerpt": "节点：品牌列出香港×20、台湾×10、日本×10、新加坡×10、美国×10、韩国×2、阿根廷×2等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-034",
+    "name": "边缘节点",
+    "sourceOrder": 34,
+    "planRowCount": 18,
+    "offerCount": 18,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "季",
+      "半年",
+      "年"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IPLC",
+      "直连"
+    ],
+    "routeEvidenceTier": "原文提及（未独立实测）",
+    "candidatePath": "/brands/edgenova/",
+    "hasDedicatedPage": false,
+    "disposition": "待补证",
+    "researchTopic": "历史报价与在售状态",
+    "summary": "边缘节点的资料包含四档常规套餐以及两档限时方案。常规档位按付款周期分别报价，当前是否在售尚未确认。 仅保留 2026-08-09 历史报价，当前在售未核。",
+    "routeExcerpt": "线路：品牌资料列高速直连、IPLC及多线路调度",
+    "deviceExcerpt": "设备：未注明",
+    "regionExcerpt": "节点：未注明",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": true,
+    "nonPromotional": false,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-035",
+    "name": "魔戒",
+    "sourceOrder": 35,
+    "planRowCount": 7,
+    "offerCount": 7,
+    "conflictPlanCount": 0,
+    "periods": [
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-035/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "按次总量与设备限制",
+    "summary": "按量不限时，流量用完即止，页面标注不限设备。",
+    "routeExcerpt": "线路：不限时按量，页面标注不限速；检测快照协议 vmess",
+    "deviceExcerpt": "设备：不限",
+    "regionExcerpt": "节点范围（品牌样本）：香港、新加坡、台湾、美国、加拿大、英国、日本、德国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-036",
+    "name": "良心云",
+    "sourceOrder": 36,
+    "planRowCount": 12,
+    "offerCount": 12,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-036/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "团队版与个人容量",
+    "summary": "设备数和标称速率随档位变化，团队版与同容量一次性包分开计费。",
+    "routeExcerpt": "检测快照协议：vless / hysteria2",
+    "deviceExcerpt": "设备：8台",
+    "regionExcerpt": "节点范围（品牌样本）：日本、美国、新加坡、香港、英国、台湾",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-037",
+    "name": "SakuraCat",
+    "sourceOrder": 37,
+    "planRowCount": 9,
+    "offerCount": 9,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-037/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "基础与进阶节点",
+    "summary": "基础节点与进阶节点分别计价。不限时包按整包总额计算。",
+    "routeExcerpt": "检测快照协议：trojan",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：香港、新加坡、台湾、日本、韩国、英国、法国、德国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-038",
+    "name": "iKuuu",
+    "sourceOrder": 38,
+    "planRowCount": 2,
+    "offerCount": 5,
+    "conflictPlanCount": 0,
+    "periods": [
+      "1天",
+      "月",
+      "季",
+      "半年",
+      "年"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-038/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "单日与30天额度",
+    "summary": "VIP分单日和30天档，单日额度不延续为月额度。",
+    "routeExcerpt": "检测快照协议：ss / vmess",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：日本、香港、新加坡、美国、台湾、英国、阿根廷、俄罗斯",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-039",
+    "name": "GLaDOS",
+    "sourceOrder": 39,
+    "planRowCount": 3,
+    "offerCount": 3,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-039/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "自然月和同时在线",
+    "summary": "自然月刷新。个人、团队和企业档同时在线上限不同。",
+    "routeExcerpt": "检测快照协议：anytls",
+    "deviceExcerpt": "设备：6台",
+    "regionExcerpt": "节点范围（品牌样本）：美国、台湾、日本",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-040",
+    "name": "飞鸟云",
+    "sourceOrder": 40,
+    "planRowCount": 14,
+    "offerCount": 14,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IPLC",
+      "BGP"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/jc-040/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "同名品牌与年付口径",
+    "summary": "以“飞鸟云”目录为准，不并入同名近似的FlyingBird。月付档每月1日刷新，年付传家宝的刷新周期需核对。",
+    "routeExcerpt": "线路：BGP中继与IPLC专线；检测快照协议 hysteria2",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：台湾、美国、新加坡、日本",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-041",
+    "name": "COCODUCK 小黄鸭",
+    "sourceOrder": 41,
+    "planRowCount": 4,
+    "offerCount": 4,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-041/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "年付77GB分配",
+    "summary": "迷你鸭按年付款、按月发放，其余三档列示月价。",
+    "routeExcerpt": "检测快照协议：vless",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：香港、台湾、日本、新加坡、美国、印度、韩国、德国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-042",
+    "name": "一分机场",
+    "sourceOrder": 42,
+    "planRowCount": 7,
+    "offerCount": 7,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-042/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "日限与月总量",
+    "summary": "同时限制日用量和套餐总额，达到日限后即使有余额也可能暂停使用。",
+    "routeExcerpt": "检测快照协议：vless / hysteria2",
+    "deviceExcerpt": "设备：10台",
+    "regionExcerpt": "节点范围（品牌样本）：美国、日本、新加坡、香港、台湾",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-043",
+    "name": "Mitce",
+    "sourceOrder": 43,
+    "planRowCount": 3,
+    "offerCount": 9,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "季",
+      "年"
+    ],
+    "currencies": [
+      "美元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-043/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "美元计价与工作空间",
+    "summary": "美元计价，同一工作空间的节点共用额度。来源IP上限不等于设备数。",
+    "routeExcerpt": "线路：按工作空间配置节点；检测快照协议 anytls / vless",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：日本、香港、台湾、美国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-044",
+    "name": "夜煞云 Night Furyx",
+    "sourceOrder": 44,
+    "planRowCount": 6,
+    "offerCount": 6,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "季",
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IPLC",
+      "中转"
+    ],
+    "routeEvidenceTier": "套餐/宣传声明提及（未独立实测）",
+    "candidatePath": "/brands/jc-044/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "季付年付与起付条件",
+    "summary": "最小两档分别按年和季度收费，单月付款从Medium开始。",
+    "routeExcerpt": "线路：公网中转和IPLC专线；检测快照协议 anytls / trojan",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：香港、台湾、新加坡、日本、美国、韩国、阿根廷、加拿大",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-045",
+    "name": "Riolu 精灵学院",
+    "sourceOrder": 45,
+    "planRowCount": 13,
+    "offerCount": 31,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "季",
+      "半年",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-045/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "周期与整包流量",
+    "summary": "周期方案和不限时流量包并列，年付50GB的刷新方式需确认。",
+    "routeExcerpt": "检测快照协议：anytls / vmess / hysteria2",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：香港、日本、美国、新加坡、英国、韩国、土耳其",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-046",
+    "name": "丛雨云",
+    "sourceOrder": 46,
+    "planRowCount": 7,
+    "offerCount": 7,
+    "conflictPlanCount": 0,
+    "periods": [
+      "30天",
+      "年",
+      "92天"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "BGP",
+      "直连",
+      "中转"
+    ],
+    "routeEvidenceTier": "补充资料提及（未独立实测）",
+    "candidatePath": "/brands/jc-046/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "30天92天与365天",
+    "summary": "按30天、92天或365天计量。名称含“几乎不限时间”的套餐仍有365天期限。",
+    "routeExcerpt": "线路：BGP中转与直连；检测快照协议 vmess",
+    "deviceExcerpt": "设备：100台",
+    "regionExcerpt": "节点范围（品牌样本）：香港、日本、美国、台湾、新加坡、加拿大、澳大利亚、韩国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-047",
+    "name": "FSCloud",
+    "sourceOrder": 47,
+    "planRowCount": 4,
+    "offerCount": 14,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "两年",
+      "三年",
+      "季",
+      "半年",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-047/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "多年度报价与按量包",
+    "summary": "年付和季付按每月额度记录，按量包只提供一份总额。",
+    "routeExcerpt": "检测快照协议：hysteria2 / vless / trojan",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：美国、德国、日本、新加坡、泰国、巴西",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-048",
+    "name": "一元机场",
+    "sourceOrder": 48,
+    "planRowCount": 4,
+    "offerCount": 4,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL"
+    ],
+    "routeEvidenceTier": "补充资料提及（未独立实测）",
+    "candidatePath": "/brands/jc-048/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "品牌名称与年付价格",
+    "summary": "公开页列出四档年付报价，品牌名称不能直接当作实际月价。",
+    "routeExcerpt": "线路：页面标称IEPL；检测快照协议 vless / trojan",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：日本、香港、美国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-049",
+    "name": "MESL Cloud",
+    "sourceOrder": 49,
+    "planRowCount": 6,
+    "offerCount": 6,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "季",
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-049/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "不同容量起付周期",
+    "summary": "Premium按流量设置不同起付周期，50GB与100GB档分别年付和季付。",
+    "routeExcerpt": "检测快照协议：trojan",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：香港、新加坡、日本、美国、德国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-050",
+    "name": "XFLTD 养鸡场",
+    "sourceOrder": 50,
+    "planRowCount": 7,
+    "offerCount": 7,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "两年",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-050/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "两年总量与不限时",
+    "summary": "包月、两年总量包和不限时包分别核算。页面标称峰值1Gbps。",
+    "routeExcerpt": "线路：资料标称峰值1Gbps；检测快照协议 anytls",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：香港、新加坡、日本、英国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-051",
+    "name": "大哥云",
+    "sourceOrder": 51,
+    "planRowCount": 5,
+    "offerCount": 5,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "季"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-051/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "同名套餐不同账期",
+    "summary": "同名A套餐因账期不同，每月流量也不同。",
+    "routeExcerpt": "检测快照协议：anytls / vless",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：美国、香港、台湾、日本、泰国、菲律宾、新加坡、韩国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-052",
+    "name": "Bitz+Net",
+    "sourceOrder": 52,
+    "planRowCount": 3,
+    "offerCount": 3,
+    "conflictPlanCount": 0,
+    "periods": [
+      "季"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-052/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "入口与区域权限",
+    "summary": "主要差别为入口、地区权限和每月流量。",
+    "routeExcerpt": "线路：按入口和地区分级；检测快照协议 trojan / vmess / vless",
+    "deviceExcerpt": "设备：不限",
+    "regionExcerpt": "节点范围（品牌样本）：香港、美国、日本、台湾、新加坡、英国、澳大利亚、菲律宾",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-053",
+    "name": "CokeCloud",
+    "sourceOrder": 53,
+    "planRowCount": 1,
+    "offerCount": 1,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-053/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "同名服务与单档证据",
+    "summary": "同名服务和不同套餐页面有分歧，仅列有明确价格与流量对应关系的公开样本。",
+    "routeExcerpt": "检测快照协议：ss / vless",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：日本、美国、香港、新加坡、德国、台湾、韩国、马来西亚",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-054",
+    "name": "LiltPupu 千速喵",
+    "sourceOrder": 54,
+    "planRowCount": 7,
+    "offerCount": 15,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "季",
+      "年",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-054/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "国内海外方案与设备说明",
+    "summary": "国内与海外方案分列。部分档位设备文字说明与后台字段有差异。",
+    "routeExcerpt": "检测快照协议：vless",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：日本、香港、新加坡、美国、韩国、台湾、马来西亚、德国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-055",
+    "name": "YkkCloud",
+    "sourceOrder": 55,
+    "planRowCount": 2,
+    "offerCount": 2,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-055/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "零元显示与资格",
+    "summary": "页面另有1000GB零元显示，未确认可订购条件，不作为免费权益。",
+    "routeExcerpt": "线路：标称1000Mbps；检测快照协议 vless",
+    "deviceExcerpt": "设备：1台",
+    "regionExcerpt": "节点范围（品牌样本）：香港、台湾、日本、美国、新加坡",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-056",
+    "name": "CatNet",
+    "sourceOrder": 56,
+    "planRowCount": 3,
+    "offerCount": 3,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-056/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "同名风险与设备上限",
+    "summary": "三档都列出3台设备。存在同名和运营风险线索，需先确认主体。",
+    "routeExcerpt": "检测快照协议：ss",
+    "deviceExcerpt": "设备：3台",
+    "regionExcerpt": "节点范围（品牌样本）：香港、日本、新加坡、美国、台湾、德国、荷兰、泰国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-057",
+    "name": "小鲤鱼",
+    "sourceOrder": 57,
+    "planRowCount": 4,
+    "offerCount": 12,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "半年",
+      "年"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-057/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "多周期报价与手续费",
+    "summary": "四档均有月、半年和年报价，支付手续费未计入。",
+    "routeExcerpt": "检测快照协议：hysteria2 / hysteria",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：美国、俄罗斯、西班牙、德国、波兰、加拿大、香港、日本",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-058",
+    "name": "雨燕云",
+    "sourceOrder": 58,
+    "planRowCount": 11,
+    "offerCount": 11,
+    "conflictPlanCount": 0,
+    "periods": [
+      "季",
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-058/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "同容量不同结算",
+    "summary": "季付入门按月分配流量。一次性包与同容量周期档的有效期不同。",
+    "routeExcerpt": "检测快照协议：anytls",
+    "deviceExcerpt": "设备：不限",
+    "regionExcerpt": "节点范围（品牌样本）：香港、新加坡、日本、美国、台湾、菲律宾、马来西亚、韩国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-059",
+    "name": "BigME 大米机场",
+    "sourceOrder": 59,
+    "planRowCount": 12,
+    "offerCount": 12,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-059/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "同名Super档",
+    "summary": "月付与总量包均有Super档。资料称除超小外的常规月包包含Emby，按量包不含。",
+    "routeExcerpt": "线路：专线入口，部分家宽节点；检测快照协议 anytls / hysteria2 / trojan",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：香港、日本、美国、新加坡、台湾、英国、法国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-060",
+    "name": "JustMySocks",
+    "sourceOrder": 60,
+    "planRowCount": 19,
+    "offerCount": 19,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月"
+    ],
+    "currencies": [
+      "美元"
+    ],
+    "routeTags": [
+      "IPLC"
+    ],
+    "routeEvidenceTier": "补充资料提及（未独立实测）",
+    "candidatePath": "/brands/jc-060/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "美元报价与地区线路",
+    "summary": "美元计价，地区与线路均影响报价，同流量不能直接视为同一产品。",
+    "routeExcerpt": "线路：地区专属方案，IPLC仅限对应档；检测快照协议 vless / ss",
+    "deviceExcerpt": "设备：5台",
+    "regionExcerpt": "节点范围（品牌样本）：洛杉矶、伦敦、香港、东京，按方案区分",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-061",
+    "name": "TaiShan Net",
+    "sourceOrder": 61,
+    "planRowCount": 5,
+    "offerCount": 9,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "年",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-061/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "十个月标价与全年合同",
+    "summary": "年付报价相当于十个月标价；Flex为整包流量，设备限制以实际条款为准。",
+    "routeExcerpt": "检测快照协议：anytls",
+    "deviceExcerpt": "设备：3台",
+    "regionExcerpt": "节点范围（品牌样本）：香港、新加坡、日本、美国、台湾、法国、英国、德国",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-062",
+    "name": "WgetCloud",
+    "sourceOrder": 62,
+    "planRowCount": 3,
+    "offerCount": 3,
+    "conflictPlanCount": 0,
+    "periods": [
+      "90天"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-062/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "90天付款与30天分配",
+    "summary": "以90天结算，每30天分配额度。在线IP限制与设备上限分开记录。",
+    "routeExcerpt": "线路：专线，分档限制在线IP；检测快照协议 trojan",
+    "deviceExcerpt": "线路：专线，分档限制在线IP；检测快照协议 trojan",
+    "regionExcerpt": "节点范围（品牌样本）：香港、台湾、新加坡、日本、美国、俄罗斯、加拿大、印尼",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-063",
+    "name": "果粒橙",
+    "sourceOrder": 63,
+    "planRowCount": 18,
+    "offerCount": 18,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "直连",
+      "中转"
+    ],
+    "routeEvidenceTier": "补充资料提及（未独立实测）",
+    "candidatePath": "/brands/jc-063/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "直连中转与团队",
+    "summary": "直连、中转、团队中转与不限时方案分别计价，TB保留页面原单位。",
+    "routeExcerpt": "线路：直连；检测快照协议 vless",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：日本、台湾",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-064",
+    "name": "CyberGuard（CG 加速器）",
+    "sourceOrder": 64,
+    "planRowCount": 7,
+    "offerCount": 18,
+    "conflictPlanCount": 0,
+    "periods": [
+      "半年",
+      "年",
+      "三年",
+      "月",
+      "季",
+      "两年",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-064/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "半年起付与按量档",
+    "summary": "轻量档最短付款周期为半年，按量档用完为止。",
+    "routeExcerpt": "检测快照协议：vless",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：日本、香港、台湾",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-065",
+    "name": "一枝红杏",
+    "sourceOrder": 65,
+    "planRowCount": 1,
+    "offerCount": 1,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-065/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "年付折算与单月资格",
+    "summary": "标价以年付计算，折合月费不能单月购买。",
+    "routeExcerpt": "线路：Trojan协议",
+    "deviceExcerpt": "设备：5台",
+    "regionExcerpt": "未提取到独立依据，待查原件",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-066",
+    "name": "Nexitally 奶昔",
+    "sourceOrder": 66,
+    "planRowCount": 2,
+    "offerCount": 6,
+    "conflictPlanCount": 0,
+    "periods": [
+      "31天",
+      "186天",
+      "372天"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-066/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "31天刷新与长期周期",
+    "summary": "每31天刷新，186天和372天分别对应6期和12期。 186÷31＝6，372÷31＝12。",
+    "routeExcerpt": "线路：AnyTLS协议",
+    "deviceExcerpt": "设备：2台",
+    "regionExcerpt": "节点范围（品牌样本）：香港、台湾、日本、新加坡、美国等，部分线路需加购",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-067",
+    "name": "TAG",
+    "sourceOrder": 67,
+    "planRowCount": 4,
+    "offerCount": 12,
+    "conflictPlanCount": 0,
+    "periods": [
+      "季",
+      "半年",
+      "年",
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL"
+    ],
+    "routeEvidenceTier": "补充资料提及（未独立实测）",
+    "candidatePath": "/brands/jc-067/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "Special年包与常规包",
+    "summary": "常规包每月分配额度，Special年包全年共用。",
+    "routeExcerpt": "线路：IEPL、Shadowsocks",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：香港等，节点随方案变化",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-068",
+    "name": "次元链接 Cylink",
+    "sourceOrder": 68,
+    "planRowCount": 15,
+    "offerCount": 15,
+    "conflictPlanCount": 0,
+    "periods": [
+      "10天",
+      "月",
+      "季",
+      "半年",
+      "年",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-068/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "全期一次发放",
+    "summary": "额度按整个付款周期一次发放。季付与年付总量并非月包的简单倍数。",
+    "routeExcerpt": "线路：普通与专线节点分开计量",
+    "deviceExcerpt": "设备：5台",
+    "regionExcerpt": "未提取到独立依据，待查原件",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-069",
+    "name": "青云梯",
+    "sourceOrder": 69,
+    "planRowCount": 4,
+    "offerCount": 6,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "季"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IPLC"
+    ],
+    "routeEvidenceTier": "补充资料提及（未独立实测）",
+    "candidatePath": "/brands/jc-069/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "年付小包与VIP周期",
+    "summary": "青云·诀为年付小包，VIP1有多个付款周期。",
+    "routeExcerpt": "线路：IPLC、Shadowsocks",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：香港、台湾、日本、新加坡、马来西亚、美国、韩国、泰国、印尼、菲律宾等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-070",
+    "name": "FastLink",
+    "sourceOrder": 70,
+    "planRowCount": 12,
+    "offerCount": 24,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月",
+      "季",
+      "半年",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-070/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "补充流量与独立套餐",
+    "summary": "周期套餐与补充流量分开，补充流量的使用条件取决于当前订阅。",
+    "routeExcerpt": "线路：Anycast调度",
+    "deviceExcerpt": "设备：不限",
+    "regionExcerpt": "未提取到独立依据，待查原件",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-071",
+    "name": "AmyTelecom",
+    "sourceOrder": 71,
+    "planRowCount": 4,
+    "offerCount": 4,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "半年",
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IPLC"
+    ],
+    "routeEvidenceTier": "补充资料提及（未独立实测）",
+    "candidatePath": "/brands/jc-071/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "不同档位起付周期",
+    "summary": "各档起付周期不同，Gold按月收费，Silver与Platinum按半年收费。",
+    "routeExcerpt": "线路：IPLC、Shadowsocks及SS2022",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "未提取到独立依据，待查原件",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-072",
+    "name": "狗狗加速",
+    "sourceOrder": 72,
+    "planRowCount": 4,
+    "offerCount": 6,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "半年",
+      "年"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-072/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "标称限速与团队权益",
+    "summary": "标准档限速100Mbps，个人与团队档的同时使用限制不同。",
+    "routeExcerpt": "未提取到独立依据，待查原件",
+    "deviceExcerpt": "设备：2台",
+    "regionExcerpt": "节点范围（品牌样本）：香港、台湾、日本、韩国、新加坡、美国等",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-073",
+    "name": "FlowerCloud",
+    "sourceOrder": 73,
+    "planRowCount": 3,
+    "offerCount": 3,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-073/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "GiB与GB换算",
+    "summary": "采用GiB标注，不能直接当作相同数值的GB比较。 按二进制与十进制换算，150 GiB＝161.0612736 GB。",
+    "routeExcerpt": "线路：SS2022",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "未提取到独立依据，待查原件",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-074",
+    "name": "SSRDOG",
+    "sourceOrder": 74,
+    "planRowCount": 2,
+    "offerCount": 4,
+    "conflictPlanCount": 0,
+    "periods": [
+      "季",
+      "年"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-074/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "轻量与标准的速率",
+    "summary": "季付与年付均按月刷新，轻量与标准档的速率和设备限制不同。",
+    "routeExcerpt": "线路：专线，具体协议存在分歧",
+    "deviceExcerpt": "设备：3台",
+    "regionExcerpt": "节点范围（品牌样本）：香港、台湾、日本、新加坡、美国、韩国、英国、加拿大",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-075",
+    "name": "悠兔",
+    "sourceOrder": 75,
+    "planRowCount": 7,
+    "offerCount": 21,
+    "conflictPlanCount": 0,
+    "periods": [
+      "季",
+      "半年",
+      "年",
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-075/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "流量倍率与全年总量",
+    "summary": "部分节点有较高倍率。轻量年付按量档全年共用，不按月刷新。",
+    "routeExcerpt": "未提取到独立依据，待查原件",
+    "deviceExcerpt": "设备：20台",
+    "regionExcerpt": "节点范围（品牌样本）：香港、美国、日本、新加坡、台湾、英国、澳大利亚、马来西亚、土耳其、阿根廷",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-076",
+    "name": "Infiniport",
+    "sourceOrder": 76,
+    "planRowCount": 9,
+    "offerCount": 9,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-076/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "GiB周期与无限符号",
+    "summary": "常规档按月提供GiB额度，∞系列按总量计，资料注明仅限个人使用。",
+    "routeExcerpt": "未提取到独立依据，待查原件",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "未提取到独立依据，待查原件",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-077",
+    "name": "泡泡狗",
+    "sourceOrder": 77,
+    "planRowCount": 7,
+    "offerCount": 19,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "季",
+      "半年",
+      "年",
+      "次"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-077/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "限时价与一次到账",
+    "summary": "周期方案和一次到账流量包分列，限期活动价格不计入月均成本。",
+    "routeExcerpt": "线路：专线，Shadowsocks Obfs",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "未提取到独立依据，待查原件",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-078",
+    "name": "FATCAT 肥猫云",
+    "sourceOrder": 78,
+    "planRowCount": 5,
+    "offerCount": 5,
+    "conflictPlanCount": 0,
+    "periods": [
+      "年",
+      "月"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "IEPL"
+    ],
+    "routeEvidenceTier": "补充资料提及（未独立实测）",
+    "candidatePath": "/brands/jc-078/",
+    "hasDedicatedPage": false,
+    "disposition": "专题引用与数据分析",
+    "researchTopic": "小包与企业档",
+    "summary": "年付小包标注每月60GB，普通月付和企业档按月计。",
+    "routeExcerpt": "线路：IEPL",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "未提取到独立依据，待查原件",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  },
+  {
+    "brandId": "JC-079",
+    "name": "飞机云",
+    "sourceOrder": 79,
+    "planRowCount": 6,
+    "offerCount": 18,
+    "conflictPlanCount": 0,
+    "periods": [
+      "月",
+      "季",
+      "年"
+    ],
+    "currencies": [
+      "元"
+    ],
+    "routeTags": [
+      "资料未标注"
+    ],
+    "routeEvidenceTier": "未提及线路术语",
+    "candidatePath": "/brands/jc-079/",
+    "hasDedicatedPage": false,
+    "disposition": "数据分析与目录收录",
+    "researchTopic": "长周期报价复算",
+    "summary": "月、季、年报价分别列出，不能默认长期订阅都有折扣。 以50GB档为例，14.99×12＝179.88元，与所列年价相同。",
+    "routeExcerpt": "未提取到独立依据，待查原件",
+    "deviceExcerpt": "未提取到独立依据，待查原件",
+    "regionExcerpt": "节点范围（品牌样本）：香港、日本等，公开测速样本",
+    "notApplicable": "不能仅凭这份资料断定稳定性、未来支付、持续运营或个人使用效果。",
+    "importApproved": true,
+    "verificationSource": "project_owner",
+    "confirmedOn": "2026-12-27",
+    "factStatus": "source_recorded",
+    "testStatus": "not_tested",
+    "promoEligible": false,
+    "nonPromotional": true,
+    "promoEnabled": false,
+    "publishApproved": null
+  }
+]

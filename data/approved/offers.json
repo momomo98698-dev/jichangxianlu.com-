@@ -1,0 +1,7162 @@
+[
+  {
+    "offerId": "JC-001-P01-O01",
+    "planRowId": "JC-001-P01",
+    "unitRaw": "元",
+    "amount": "147",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-001-P02-O01",
+    "planRowId": "JC-001-P02",
+    "unitRaw": "元",
+    "amount": "99",
+    "period": "年",
+    "monthlyEquivalent": "8.25",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-001-P03-O01",
+    "planRowId": "JC-001-P03",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-001-P04-O01",
+    "planRowId": "JC-001-P04",
+    "unitRaw": "元",
+    "amount": "34",
+    "period": "月",
+    "monthlyEquivalent": "34.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-001-P05-O01",
+    "planRowId": "JC-001-P05",
+    "unitRaw": "元",
+    "amount": "68",
+    "period": "月",
+    "monthlyEquivalent": "68.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-001-P06-O01",
+    "planRowId": "JC-001-P06",
+    "unitRaw": "元",
+    "amount": "138",
+    "period": "月",
+    "monthlyEquivalent": "138.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-001-P07-O01",
+    "planRowId": "JC-001-P07",
+    "unitRaw": "元",
+    "amount": "680",
+    "period": "月",
+    "monthlyEquivalent": "680.00",
+    "priceStatus": "display_only",
+    "sourceTags": "资料已批准入库，定制/展示"
+  },
+  {
+    "offerId": "JC-002-P01-O01",
+    "planRowId": "JC-002-P01",
+    "unitRaw": "元",
+    "amount": "109",
+    "period": "年",
+    "monthlyEquivalent": "9.08",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-002-P02-O01",
+    "planRowId": "JC-002-P02",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "月",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-002-P03-O01",
+    "planRowId": "JC-002-P03",
+    "unitRaw": "元",
+    "amount": "40",
+    "period": "月",
+    "monthlyEquivalent": "40.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-002-P04-O01",
+    "planRowId": "JC-002-P04",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "月",
+    "monthlyEquivalent": "100.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-002-P05-O01",
+    "planRowId": "JC-002-P05",
+    "unitRaw": "元",
+    "amount": "180",
+    "period": "月",
+    "monthlyEquivalent": "180.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-002-P06-O01",
+    "planRowId": "JC-002-P06",
+    "unitRaw": "元",
+    "amount": "219",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-002-P07-O01",
+    "planRowId": "JC-002-P07",
+    "unitRaw": "元",
+    "amount": "529",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-002-P08-O01",
+    "planRowId": "JC-002-P08",
+    "unitRaw": "元",
+    "amount": "959",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-002-P09-O01",
+    "planRowId": "JC-002-P09",
+    "unitRaw": "元",
+    "amount": "680",
+    "period": "月",
+    "monthlyEquivalent": "680.00",
+    "priceStatus": "display_only",
+    "sourceTags": "资料已批准入库，定制/展示"
+  },
+  {
+    "offerId": "JC-003-P01-O01",
+    "planRowId": "JC-003-P01",
+    "unitRaw": "元",
+    "amount": "84",
+    "period": "年",
+    "monthlyEquivalent": "7.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-003-P02-O01",
+    "planRowId": "JC-003-P02",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-003-P03-O01",
+    "planRowId": "JC-003-P03",
+    "unitRaw": "元",
+    "amount": "45",
+    "period": "月",
+    "monthlyEquivalent": "45.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-003-P04-O01",
+    "planRowId": "JC-003-P04",
+    "unitRaw": "元",
+    "amount": "85",
+    "period": "月",
+    "monthlyEquivalent": "85.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-003-P05-O01",
+    "planRowId": "JC-003-P05",
+    "unitRaw": "元",
+    "amount": "150",
+    "period": "月",
+    "monthlyEquivalent": "150.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-003-P06-O01",
+    "planRowId": "JC-003-P06",
+    "unitRaw": "元",
+    "amount": "680",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-003-P07-O01",
+    "planRowId": "JC-003-P07",
+    "unitRaw": "元",
+    "amount": "550",
+    "period": "月",
+    "monthlyEquivalent": "550.00",
+    "priceStatus": "display_only",
+    "sourceTags": "资料已批准入库，定制/展示"
+  },
+  {
+    "offerId": "JC-004-P01-O01",
+    "planRowId": "JC-004-P01",
+    "unitRaw": "元",
+    "amount": "99",
+    "period": "年",
+    "monthlyEquivalent": "8.25",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-004-P02-O01",
+    "planRowId": "JC-004-P02",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-004-P03-O01",
+    "planRowId": "JC-004-P03",
+    "unitRaw": "元",
+    "amount": "55",
+    "period": "月",
+    "monthlyEquivalent": "55.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-004-P04-O01",
+    "planRowId": "JC-004-P04",
+    "unitRaw": "元",
+    "amount": "125",
+    "period": "月",
+    "monthlyEquivalent": "125.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-004-P05-O01",
+    "planRowId": "JC-004-P05",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-004-P06-O01",
+    "planRowId": "JC-004-P06",
+    "unitRaw": "元",
+    "amount": "200",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-004-P07-O01",
+    "planRowId": "JC-004-P07",
+    "unitRaw": "元",
+    "amount": "370",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-005-P01-O01",
+    "planRowId": "JC-005-P01",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件"
+  },
+  {
+    "offerId": "JC-005-P02-O01",
+    "planRowId": "JC-005-P02",
+    "unitRaw": "元",
+    "amount": "180",
+    "period": "年",
+    "monthlyEquivalent": "15.00",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件"
+  },
+  {
+    "offerId": "JC-005-P03-O01",
+    "planRowId": "JC-005-P03",
+    "unitRaw": "元",
+    "amount": "19.99",
+    "period": "月",
+    "monthlyEquivalent": "19.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-005-P04-O01",
+    "planRowId": "JC-005-P04",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-005-P05-O01",
+    "planRowId": "JC-005-P05",
+    "unitRaw": "元",
+    "amount": "43",
+    "period": "月",
+    "monthlyEquivalent": "43.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-005-P06-O01",
+    "planRowId": "JC-005-P06",
+    "unitRaw": "元",
+    "amount": "73",
+    "period": "月",
+    "monthlyEquivalent": "73.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-005-P07-O01",
+    "planRowId": "JC-005-P07",
+    "unitRaw": "元",
+    "amount": "268",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-005-P08-O01",
+    "planRowId": "JC-005-P08",
+    "unitRaw": "元",
+    "amount": "498",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-006-P01-O01",
+    "planRowId": "JC-006-P01",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-006-P02-O01",
+    "planRowId": "JC-006-P02",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-006-P03-O01",
+    "planRowId": "JC-006-P03",
+    "unitRaw": "元",
+    "amount": "50",
+    "period": "月",
+    "monthlyEquivalent": "50.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-006-P04-O01",
+    "planRowId": "JC-006-P04",
+    "unitRaw": "元",
+    "amount": "70",
+    "period": "月",
+    "monthlyEquivalent": "70.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-006-P05-O01",
+    "planRowId": "JC-006-P05",
+    "unitRaw": "元",
+    "amount": "130",
+    "period": "月",
+    "monthlyEquivalent": "130.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-006-P06-O01",
+    "planRowId": "JC-006-P06",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-006-P07-O01",
+    "planRowId": "JC-006-P07",
+    "unitRaw": "元",
+    "amount": "300",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-006-P08-O01",
+    "planRowId": "JC-006-P08",
+    "unitRaw": "元",
+    "amount": "600",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-006-P09-O01",
+    "planRowId": "JC-006-P09",
+    "unitRaw": "元",
+    "amount": "700",
+    "period": "月",
+    "monthlyEquivalent": "700.00",
+    "priceStatus": "display_only",
+    "sourceTags": "资料已批准入库，定制/展示"
+  },
+  {
+    "offerId": "JC-007-P01-O01",
+    "planRowId": "JC-007-P01",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件"
+  },
+  {
+    "offerId": "JC-007-P06-O01",
+    "planRowId": "JC-007-P06",
+    "unitRaw": "元",
+    "amount": "122",
+    "period": "月",
+    "monthlyEquivalent": "122.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-007-P08-O01",
+    "planRowId": "JC-007-P08",
+    "unitRaw": "元",
+    "amount": "680",
+    "period": "月",
+    "monthlyEquivalent": "680.00",
+    "priceStatus": "display_only",
+    "sourceTags": "资料已批准入库，定制/展示"
+  },
+  {
+    "offerId": "JC-008-P01-O01",
+    "planRowId": "JC-008-P01",
+    "unitRaw": "元",
+    "amount": "15",
+    "period": "月",
+    "monthlyEquivalent": "15.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-008-P02-O01",
+    "planRowId": "JC-008-P02",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-008-P05-O01",
+    "planRowId": "JC-008-P05",
+    "unitRaw": "元",
+    "amount": "200",
+    "period": "月",
+    "monthlyEquivalent": "200.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-009-P01-O01",
+    "planRowId": "JC-009-P01",
+    "unitRaw": "元",
+    "amount": "24",
+    "period": "月",
+    "monthlyEquivalent": "24.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-009-P02-O01",
+    "planRowId": "JC-009-P02",
+    "unitRaw": "元",
+    "amount": "48",
+    "period": "月",
+    "monthlyEquivalent": "48.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-009-P03-O01",
+    "planRowId": "JC-009-P03",
+    "unitRaw": "元",
+    "amount": "105",
+    "period": "月",
+    "monthlyEquivalent": "105.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-009-P04-O01",
+    "planRowId": "JC-009-P04",
+    "unitRaw": "元",
+    "amount": "185",
+    "period": "月",
+    "monthlyEquivalent": "185.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-009-P05-O01",
+    "planRowId": "JC-009-P05",
+    "unitRaw": "元",
+    "amount": "680",
+    "period": "月",
+    "monthlyEquivalent": "680.00",
+    "priceStatus": "display_only",
+    "sourceTags": "资料已批准入库，定制/展示"
+  },
+  {
+    "offerId": "JC-010-P01-O01",
+    "planRowId": "JC-010-P01",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-010-P02-O01",
+    "planRowId": "JC-010-P02",
+    "unitRaw": "元",
+    "amount": "168",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-010-P03-O01",
+    "planRowId": "JC-010-P03",
+    "unitRaw": "元",
+    "amount": "24.50",
+    "period": "月",
+    "monthlyEquivalent": "24.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-010-P04-O01",
+    "planRowId": "JC-010-P04",
+    "unitRaw": "元",
+    "amount": "36.50",
+    "period": "月",
+    "monthlyEquivalent": "36.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-010-P05-O01",
+    "planRowId": "JC-010-P05",
+    "unitRaw": "元",
+    "amount": "73.50",
+    "period": "月",
+    "monthlyEquivalent": "73.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-010-P06-O01",
+    "planRowId": "JC-010-P06",
+    "unitRaw": "元",
+    "amount": "148.50",
+    "period": "月",
+    "monthlyEquivalent": "148.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-010-P07-O01",
+    "planRowId": "JC-010-P07",
+    "unitRaw": "元",
+    "amount": "600",
+    "period": "月",
+    "monthlyEquivalent": "600.00",
+    "priceStatus": "display_only",
+    "sourceTags": "资料已批准入库，口径说明、定制/展示"
+  },
+  {
+    "offerId": "JC-011-P01-O01",
+    "planRowId": "JC-011-P01",
+    "unitRaw": "元",
+    "amount": "99.90",
+    "period": "年",
+    "monthlyEquivalent": "8.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-011-P02-O01",
+    "planRowId": "JC-011-P02",
+    "unitRaw": "元",
+    "amount": "165",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-011-P03-O01",
+    "planRowId": "JC-011-P03",
+    "unitRaw": "元",
+    "amount": "24.90",
+    "period": "月",
+    "monthlyEquivalent": "24.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-011-P04-O01",
+    "planRowId": "JC-011-P04",
+    "unitRaw": "元",
+    "amount": "36.90",
+    "period": "月",
+    "monthlyEquivalent": "36.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-011-P05-O01",
+    "planRowId": "JC-011-P05",
+    "unitRaw": "元",
+    "amount": "74.90",
+    "period": "月",
+    "monthlyEquivalent": "74.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-011-P06-O01",
+    "planRowId": "JC-011-P06",
+    "unitRaw": "元",
+    "amount": "149.90",
+    "period": "月",
+    "monthlyEquivalent": "149.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-011-P07-O01",
+    "planRowId": "JC-011-P07",
+    "unitRaw": "元",
+    "amount": "79.90",
+    "period": "年",
+    "monthlyEquivalent": "6.66",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-011-P08-O01",
+    "planRowId": "JC-011-P08",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-011-P09-O01",
+    "planRowId": "JC-011-P09",
+    "unitRaw": "元",
+    "amount": "365",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-012-P01-O01",
+    "planRowId": "JC-012-P01",
+    "unitRaw": "元",
+    "amount": "89",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-012-P02-O01",
+    "planRowId": "JC-012-P02",
+    "unitRaw": "元",
+    "amount": "89",
+    "period": "年",
+    "monthlyEquivalent": "7.42",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件"
+  },
+  {
+    "offerId": "JC-012-P03-O01",
+    "planRowId": "JC-012-P03",
+    "unitRaw": "元",
+    "amount": "18",
+    "period": "月",
+    "monthlyEquivalent": "18.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-012-P04-O01",
+    "planRowId": "JC-012-P04",
+    "unitRaw": "元",
+    "amount": "34",
+    "period": "月",
+    "monthlyEquivalent": "34.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-012-P05-O01",
+    "planRowId": "JC-012-P05",
+    "unitRaw": "元",
+    "amount": "68",
+    "period": "月",
+    "monthlyEquivalent": "68.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-012-P06-O01",
+    "planRowId": "JC-012-P06",
+    "unitRaw": "元",
+    "amount": "130",
+    "period": "月",
+    "monthlyEquivalent": "130.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-012-P07-O01",
+    "planRowId": "JC-012-P07",
+    "unitRaw": "元",
+    "amount": "680",
+    "period": "月",
+    "monthlyEquivalent": "680.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-013-P01-O01",
+    "planRowId": "JC-013-P01",
+    "unitRaw": "元",
+    "amount": "15",
+    "period": "月",
+    "monthlyEquivalent": "15.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-013-P02-O01",
+    "planRowId": "JC-013-P02",
+    "unitRaw": "元",
+    "amount": "22",
+    "period": "月",
+    "monthlyEquivalent": "22.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-013-P03-O01",
+    "planRowId": "JC-013-P03",
+    "unitRaw": "元",
+    "amount": "35",
+    "period": "月",
+    "monthlyEquivalent": "35.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-013-P04-O01",
+    "planRowId": "JC-013-P04",
+    "unitRaw": "元",
+    "amount": "95",
+    "period": "月",
+    "monthlyEquivalent": "95.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-013-P05-O01",
+    "planRowId": "JC-013-P05",
+    "unitRaw": "元",
+    "amount": "180",
+    "period": "月",
+    "monthlyEquivalent": "180.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-013-P06-O01",
+    "planRowId": "JC-013-P06",
+    "unitRaw": "元",
+    "amount": "120",
+    "period": "年",
+    "monthlyEquivalent": "10.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库，口径说明"
+  },
+  {
+    "offerId": "JC-014-P01-O01",
+    "planRowId": "JC-014-P01",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "月",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-014-P02-O01",
+    "planRowId": "JC-014-P02",
+    "unitRaw": "元",
+    "amount": "40",
+    "period": "月",
+    "monthlyEquivalent": "40.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-014-P03-O01",
+    "planRowId": "JC-014-P03",
+    "unitRaw": "元",
+    "amount": "80",
+    "period": "月",
+    "monthlyEquivalent": "80.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-014-P04-O01",
+    "planRowId": "JC-014-P04",
+    "unitRaw": "元",
+    "amount": "160",
+    "period": "月",
+    "monthlyEquivalent": "160.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-015-P01-O01",
+    "planRowId": "JC-015-P01",
+    "unitRaw": "元",
+    "amount": "18.75",
+    "period": "月",
+    "monthlyEquivalent": "18.75",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-015-P02-O01",
+    "planRowId": "JC-015-P02",
+    "unitRaw": "元",
+    "amount": "51",
+    "period": "季",
+    "monthlyEquivalent": "17.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-015-P03-O01",
+    "planRowId": "JC-015-P03",
+    "unitRaw": "元",
+    "amount": "180",
+    "period": "年",
+    "monthlyEquivalent": "15.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-015-P04-O01",
+    "planRowId": "JC-015-P04",
+    "unitRaw": "元",
+    "amount": "37.50",
+    "period": "月",
+    "monthlyEquivalent": "37.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-015-P05-O01",
+    "planRowId": "JC-015-P05",
+    "unitRaw": "元",
+    "amount": "95.62",
+    "period": "季",
+    "monthlyEquivalent": "31.87",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-015-P06-O01",
+    "planRowId": "JC-015-P06",
+    "unitRaw": "元",
+    "amount": "360",
+    "period": "年",
+    "monthlyEquivalent": "30.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-016-P01-O01",
+    "planRowId": "JC-016-P01",
+    "unitRaw": "元",
+    "amount": "19.90",
+    "period": "年",
+    "monthlyEquivalent": "1.66",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件"
+  },
+  {
+    "offerId": "JC-016-P02-O01",
+    "planRowId": "JC-016-P02",
+    "unitRaw": "元",
+    "amount": "39",
+    "period": "年",
+    "monthlyEquivalent": "3.25",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-016-P03-O01",
+    "planRowId": "JC-016-P03",
+    "unitRaw": "元",
+    "amount": "7.90",
+    "period": "月",
+    "monthlyEquivalent": "7.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-016-P04-O01",
+    "planRowId": "JC-016-P04",
+    "unitRaw": "元",
+    "amount": "5",
+    "period": "月",
+    "monthlyEquivalent": "5.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-016-P05-O01",
+    "planRowId": "JC-016-P05",
+    "unitRaw": "元",
+    "amount": "15.99",
+    "period": "月",
+    "monthlyEquivalent": "15.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-016-P06-O01",
+    "planRowId": "JC-016-P06",
+    "unitRaw": "元",
+    "amount": "39.90",
+    "period": "年",
+    "monthlyEquivalent": "3.33",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件"
+  },
+  {
+    "offerId": "JC-017-P01-O01",
+    "planRowId": "JC-017-P01",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-017-P02-O01",
+    "planRowId": "JC-017-P02",
+    "unitRaw": "元",
+    "amount": "79",
+    "period": "月",
+    "monthlyEquivalent": "79.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-017-P03-O01",
+    "planRowId": "JC-017-P03",
+    "unitRaw": "元",
+    "amount": "45",
+    "period": "月",
+    "monthlyEquivalent": "45.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-017-P04-O01",
+    "planRowId": "JC-017-P04",
+    "unitRaw": "元",
+    "amount": "77",
+    "period": "月",
+    "monthlyEquivalent": "77.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-017-P05-O01",
+    "planRowId": "JC-017-P05",
+    "unitRaw": "元",
+    "amount": "117",
+    "period": "月",
+    "monthlyEquivalent": "117.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-017-P06-O01",
+    "planRowId": "JC-017-P06",
+    "unitRaw": "元",
+    "amount": "680",
+    "period": "月",
+    "monthlyEquivalent": "680.00",
+    "priceStatus": "display_only",
+    "sourceTags": "资料已批准入库，定制/展示"
+  },
+  {
+    "offerId": "JC-018-P01-O01",
+    "planRowId": "JC-018-P01",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库，入口获项目方批准"
+  },
+  {
+    "offerId": "JC-018-P02-O01",
+    "planRowId": "JC-018-P02",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库，入口获项目方批准"
+  },
+  {
+    "offerId": "JC-018-P03-O01",
+    "planRowId": "JC-018-P03",
+    "unitRaw": "元",
+    "amount": "45",
+    "period": "月",
+    "monthlyEquivalent": "45.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库，入口获项目方批准"
+  },
+  {
+    "offerId": "JC-018-P04-O01",
+    "planRowId": "JC-018-P04",
+    "unitRaw": "元",
+    "amount": "85",
+    "period": "月",
+    "monthlyEquivalent": "85.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库，入口获项目方批准"
+  },
+  {
+    "offerId": "JC-018-P05-O01",
+    "planRowId": "JC-018-P05",
+    "unitRaw": "元",
+    "amount": "150",
+    "period": "月",
+    "monthlyEquivalent": "150.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库，入口获项目方批准"
+  },
+  {
+    "offerId": "JC-018-P06-O01",
+    "planRowId": "JC-018-P06",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库，入口获项目方批准"
+  },
+  {
+    "offerId": "JC-019-P01-O01",
+    "planRowId": "JC-019-P01",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-019-P02-O01",
+    "planRowId": "JC-019-P02",
+    "unitRaw": "元",
+    "amount": "50",
+    "period": "月",
+    "monthlyEquivalent": "50.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-019-P03-O01",
+    "planRowId": "JC-019-P03",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "月",
+    "monthlyEquivalent": "100.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-019-P04-O01",
+    "planRowId": "JC-019-P04",
+    "unitRaw": "元",
+    "amount": "200",
+    "period": "月",
+    "monthlyEquivalent": "200.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-020-P01-O01",
+    "planRowId": "JC-020-P01",
+    "unitRaw": "元",
+    "amount": "97",
+    "period": "年",
+    "monthlyEquivalent": "8.08",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-020-P02-O01",
+    "planRowId": "JC-020-P02",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-020-P03-O01",
+    "planRowId": "JC-020-P03",
+    "unitRaw": "元",
+    "amount": "157",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-020-P04-O01",
+    "planRowId": "JC-020-P04",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-020-P05-O01",
+    "planRowId": "JC-020-P05",
+    "unitRaw": "元",
+    "amount": "45",
+    "period": "月",
+    "monthlyEquivalent": "45.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-020-P06-O01",
+    "planRowId": "JC-020-P06",
+    "unitRaw": "元",
+    "amount": "65",
+    "period": "季",
+    "monthlyEquivalent": "21.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-020-P07-O01",
+    "planRowId": "JC-020-P07",
+    "unitRaw": "元",
+    "amount": "125",
+    "period": "季",
+    "monthlyEquivalent": "41.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-020-P08-O01",
+    "planRowId": "JC-020-P08",
+    "unitRaw": "元",
+    "amount": "195",
+    "period": "年",
+    "monthlyEquivalent": "16.25",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-020-P09-O01",
+    "planRowId": "JC-020-P09",
+    "unitRaw": "元",
+    "amount": "295",
+    "period": "年",
+    "monthlyEquivalent": "24.58",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-020-P10-O01",
+    "planRowId": "JC-020-P10",
+    "unitRaw": "元",
+    "amount": "65",
+    "period": "月",
+    "monthlyEquivalent": "65.00",
+    "priceStatus": "display_only",
+    "sourceTags": "资料已批准入库，定制/展示"
+  },
+  {
+    "offerId": "JC-021-P01-O01",
+    "planRowId": "JC-021-P01",
+    "unitRaw": "元",
+    "amount": "48",
+    "period": "季",
+    "monthlyEquivalent": "16.00",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件"
+  },
+  {
+    "offerId": "JC-021-P02-O01",
+    "planRowId": "JC-021-P02",
+    "unitRaw": "元",
+    "amount": "98",
+    "period": "年",
+    "monthlyEquivalent": "8.17",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P03-O01",
+    "planRowId": "JC-021-P03",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "月",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P03-O02",
+    "planRowId": "JC-021-P03",
+    "unitRaw": "元",
+    "amount": "55",
+    "period": "季",
+    "monthlyEquivalent": "18.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P03-O03",
+    "planRowId": "JC-021-P03",
+    "unitRaw": "元",
+    "amount": "98",
+    "period": "半年",
+    "monthlyEquivalent": "16.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P03-O04",
+    "planRowId": "JC-021-P03",
+    "unitRaw": "元",
+    "amount": "168",
+    "period": "年",
+    "monthlyEquivalent": "14.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P04-O01",
+    "planRowId": "JC-021-P04",
+    "unitRaw": "元",
+    "amount": "35",
+    "period": "月",
+    "monthlyEquivalent": "35.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P04-O02",
+    "planRowId": "JC-021-P04",
+    "unitRaw": "元",
+    "amount": "98",
+    "period": "季",
+    "monthlyEquivalent": "32.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P04-O03",
+    "planRowId": "JC-021-P04",
+    "unitRaw": "元",
+    "amount": "178",
+    "period": "半年",
+    "monthlyEquivalent": "29.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P04-O04",
+    "planRowId": "JC-021-P04",
+    "unitRaw": "元",
+    "amount": "298",
+    "period": "年",
+    "monthlyEquivalent": "24.83",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P05-O01",
+    "planRowId": "JC-021-P05",
+    "unitRaw": "元",
+    "amount": "55",
+    "period": "月",
+    "monthlyEquivalent": "55.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P05-O02",
+    "planRowId": "JC-021-P05",
+    "unitRaw": "元",
+    "amount": "155",
+    "period": "季",
+    "monthlyEquivalent": "51.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P05-O03",
+    "planRowId": "JC-021-P05",
+    "unitRaw": "元",
+    "amount": "288",
+    "period": "半年",
+    "monthlyEquivalent": "48.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P05-O04",
+    "planRowId": "JC-021-P05",
+    "unitRaw": "元",
+    "amount": "498",
+    "period": "年",
+    "monthlyEquivalent": "41.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P06-O01",
+    "planRowId": "JC-021-P06",
+    "unitRaw": "元",
+    "amount": "95",
+    "period": "月",
+    "monthlyEquivalent": "95.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P06-O02",
+    "planRowId": "JC-021-P06",
+    "unitRaw": "元",
+    "amount": "268",
+    "period": "季",
+    "monthlyEquivalent": "89.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P06-O03",
+    "planRowId": "JC-021-P06",
+    "unitRaw": "元",
+    "amount": "498",
+    "period": "半年",
+    "monthlyEquivalent": "83.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P06-O04",
+    "planRowId": "JC-021-P06",
+    "unitRaw": "元",
+    "amount": "888",
+    "period": "年",
+    "monthlyEquivalent": "74.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P07-O01",
+    "planRowId": "JC-021-P07",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P08-O01",
+    "planRowId": "JC-021-P08",
+    "unitRaw": "元",
+    "amount": "200",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-021-P09-O01",
+    "planRowId": "JC-021-P09",
+    "unitRaw": "元",
+    "amount": "400",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-022-P01-O01",
+    "planRowId": "JC-022-P01",
+    "unitRaw": "元",
+    "amount": "98",
+    "period": "年",
+    "monthlyEquivalent": "8.17",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-022-P02-O01",
+    "planRowId": "JC-022-P02",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-022-P03-O01",
+    "planRowId": "JC-022-P03",
+    "unitRaw": "元",
+    "amount": "45",
+    "period": "月",
+    "monthlyEquivalent": "45.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-022-P04-O01",
+    "planRowId": "JC-022-P04",
+    "unitRaw": "元",
+    "amount": "80",
+    "period": "月",
+    "monthlyEquivalent": "80.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-022-P05-O01",
+    "planRowId": "JC-022-P05",
+    "unitRaw": "元",
+    "amount": "150",
+    "period": "月",
+    "monthlyEquivalent": "150.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-022-P06-O01",
+    "planRowId": "JC-022-P06",
+    "unitRaw": "元",
+    "amount": "78",
+    "period": "月",
+    "monthlyEquivalent": "78.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-022-P07-O01",
+    "planRowId": "JC-022-P07",
+    "unitRaw": "元",
+    "amount": "120",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-022-P08-O01",
+    "planRowId": "JC-022-P08",
+    "unitRaw": "元",
+    "amount": "250",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-023-P01-O01",
+    "planRowId": "JC-023-P01",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-023-P02-O01",
+    "planRowId": "JC-023-P02",
+    "unitRaw": "元",
+    "amount": "50",
+    "period": "月",
+    "monthlyEquivalent": "50.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-023-P03-O01",
+    "planRowId": "JC-023-P03",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "月",
+    "monthlyEquivalent": "100.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-024-P01-O01",
+    "planRowId": "JC-024-P01",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-024-P02-O01",
+    "planRowId": "JC-024-P02",
+    "unitRaw": "元",
+    "amount": "180",
+    "period": "年",
+    "monthlyEquivalent": "15.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-024-P03-O01",
+    "planRowId": "JC-024-P03",
+    "unitRaw": "元",
+    "amount": "24",
+    "period": "月",
+    "monthlyEquivalent": "24.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-024-P04-O01",
+    "planRowId": "JC-024-P04",
+    "unitRaw": "元",
+    "amount": "44",
+    "period": "月",
+    "monthlyEquivalent": "44.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-024-P05-O01",
+    "planRowId": "JC-024-P05",
+    "unitRaw": "元",
+    "amount": "84",
+    "period": "月",
+    "monthlyEquivalent": "84.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-024-P06-O01",
+    "planRowId": "JC-024-P06",
+    "unitRaw": "元",
+    "amount": "134",
+    "period": "月",
+    "monthlyEquivalent": "134.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-024-P07-O01",
+    "planRowId": "JC-024-P07",
+    "unitRaw": "元",
+    "amount": "150",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-024-P08-O01",
+    "planRowId": "JC-024-P08",
+    "unitRaw": "元",
+    "amount": "288",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-025-P02-O01",
+    "planRowId": "JC-025-P02",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "月",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-025-P03-O01",
+    "planRowId": "JC-025-P03",
+    "unitRaw": "元",
+    "amount": "40",
+    "period": "月",
+    "monthlyEquivalent": "40.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-025-P04-O01",
+    "planRowId": "JC-025-P04",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "月",
+    "monthlyEquivalent": "100.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-025-P05-O01",
+    "planRowId": "JC-025-P05",
+    "unitRaw": "元",
+    "amount": "180",
+    "period": "月",
+    "monthlyEquivalent": "180.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-025-P06-O01",
+    "planRowId": "JC-025-P06",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-025-P07-O01",
+    "planRowId": "JC-025-P07",
+    "unitRaw": "元",
+    "amount": "360",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-025-P08-O01",
+    "planRowId": "JC-025-P08",
+    "unitRaw": "元",
+    "amount": "700",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-025-P09-O01",
+    "planRowId": "JC-025-P09",
+    "unitRaw": "元",
+    "amount": "680",
+    "period": "月",
+    "monthlyEquivalent": "680.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-026-P01-O01",
+    "planRowId": "JC-026-P01",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件"
+  },
+  {
+    "offerId": "JC-026-P02-O01",
+    "planRowId": "JC-026-P02",
+    "unitRaw": "元",
+    "amount": "180",
+    "period": "年",
+    "monthlyEquivalent": "15.00",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件"
+  },
+  {
+    "offerId": "JC-026-P03-O01",
+    "planRowId": "JC-026-P03",
+    "unitRaw": "元",
+    "amount": "19.88",
+    "period": "月",
+    "monthlyEquivalent": "19.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-026-P04-O01",
+    "planRowId": "JC-026-P04",
+    "unitRaw": "元",
+    "amount": "24.88",
+    "period": "月",
+    "monthlyEquivalent": "24.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-026-P05-O01",
+    "planRowId": "JC-026-P05",
+    "unitRaw": "元",
+    "amount": "38.88",
+    "period": "月",
+    "monthlyEquivalent": "38.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-026-P06-O01",
+    "planRowId": "JC-026-P06",
+    "unitRaw": "元",
+    "amount": "68.88",
+    "period": "月",
+    "monthlyEquivalent": "68.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-026-P07-O01",
+    "planRowId": "JC-026-P07",
+    "unitRaw": "元",
+    "amount": "198",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-026-P08-O01",
+    "planRowId": "JC-026-P08",
+    "unitRaw": "元",
+    "amount": "468",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-027-P01-O01",
+    "planRowId": "JC-027-P01",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库，入口获项目方批准"
+  },
+  {
+    "offerId": "JC-027-P02-O01",
+    "planRowId": "JC-027-P02",
+    "unitRaw": "元",
+    "amount": "19.88",
+    "period": "月",
+    "monthlyEquivalent": "19.88",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-027-P03-O01",
+    "planRowId": "JC-027-P03",
+    "unitRaw": "元",
+    "amount": "24.88",
+    "period": "月",
+    "monthlyEquivalent": "24.88",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-027-P04-O01",
+    "planRowId": "JC-027-P04",
+    "unitRaw": "元",
+    "amount": "38.88",
+    "period": "月",
+    "monthlyEquivalent": "38.88",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-027-P05-O01",
+    "planRowId": "JC-027-P05",
+    "unitRaw": "元",
+    "amount": "68.88",
+    "period": "月",
+    "monthlyEquivalent": "68.88",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-027-P06-O01",
+    "planRowId": "JC-027-P06",
+    "unitRaw": "元",
+    "amount": "48.88",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库，入口获项目方批准"
+  },
+  {
+    "offerId": "JC-027-P07-O01",
+    "planRowId": "JC-027-P07",
+    "unitRaw": "元",
+    "amount": "98.88",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库，入口获项目方批准"
+  },
+  {
+    "offerId": "JC-027-P08-O01",
+    "planRowId": "JC-027-P08",
+    "unitRaw": "元",
+    "amount": "199",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库，入口获项目方批准"
+  },
+  {
+    "offerId": "JC-027-P09-O01",
+    "planRowId": "JC-027-P09",
+    "unitRaw": "元",
+    "amount": "499",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库，入口获项目方批准"
+  },
+  {
+    "offerId": "JC-028-P01-O01",
+    "planRowId": "JC-028-P01",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件"
+  },
+  {
+    "offerId": "JC-028-P02-O01",
+    "planRowId": "JC-028-P02",
+    "unitRaw": "元",
+    "amount": "24",
+    "period": "月",
+    "monthlyEquivalent": "24.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P02-O02",
+    "planRowId": "JC-028-P02",
+    "unitRaw": "元",
+    "amount": "64.80",
+    "period": "季",
+    "monthlyEquivalent": "21.60",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P02-O03",
+    "planRowId": "JC-028-P02",
+    "unitRaw": "元",
+    "amount": "122.40",
+    "period": "半年",
+    "monthlyEquivalent": "20.40",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P02-O04",
+    "planRowId": "JC-028-P02",
+    "unitRaw": "元",
+    "amount": "230.40",
+    "period": "年",
+    "monthlyEquivalent": "19.20",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P03-O01",
+    "planRowId": "JC-028-P03",
+    "unitRaw": "元",
+    "amount": "40",
+    "period": "月",
+    "monthlyEquivalent": "40.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P03-O02",
+    "planRowId": "JC-028-P03",
+    "unitRaw": "元",
+    "amount": "108",
+    "period": "季",
+    "monthlyEquivalent": "36.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P03-O03",
+    "planRowId": "JC-028-P03",
+    "unitRaw": "元",
+    "amount": "204",
+    "period": "半年",
+    "monthlyEquivalent": "34.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P03-O04",
+    "planRowId": "JC-028-P03",
+    "unitRaw": "元",
+    "amount": "384",
+    "period": "年",
+    "monthlyEquivalent": "32.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P04-O01",
+    "planRowId": "JC-028-P04",
+    "unitRaw": "元",
+    "amount": "60",
+    "period": "月",
+    "monthlyEquivalent": "60.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P04-O02",
+    "planRowId": "JC-028-P04",
+    "unitRaw": "元",
+    "amount": "162",
+    "period": "季",
+    "monthlyEquivalent": "54.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P04-O03",
+    "planRowId": "JC-028-P04",
+    "unitRaw": "元",
+    "amount": "306",
+    "period": "半年",
+    "monthlyEquivalent": "51.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P04-O04",
+    "planRowId": "JC-028-P04",
+    "unitRaw": "元",
+    "amount": "576",
+    "period": "年",
+    "monthlyEquivalent": "48.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P05-O01",
+    "planRowId": "JC-028-P05",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "月",
+    "monthlyEquivalent": "100.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P05-O02",
+    "planRowId": "JC-028-P05",
+    "unitRaw": "元",
+    "amount": "270",
+    "period": "季",
+    "monthlyEquivalent": "90.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P05-O03",
+    "planRowId": "JC-028-P05",
+    "unitRaw": "元",
+    "amount": "510",
+    "period": "半年",
+    "monthlyEquivalent": "85.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P05-O04",
+    "planRowId": "JC-028-P05",
+    "unitRaw": "元",
+    "amount": "960",
+    "period": "年",
+    "monthlyEquivalent": "80.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P06-O01",
+    "planRowId": "JC-028-P06",
+    "unitRaw": "元",
+    "amount": "99",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P07-O01",
+    "planRowId": "JC-028-P07",
+    "unitRaw": "元",
+    "amount": "218",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-028-P08-O01",
+    "planRowId": "JC-028-P08",
+    "unitRaw": "元",
+    "amount": "498",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P01-O01",
+    "planRowId": "JC-029-P01",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "conditional",
+    "sourceTags": "资料已批准入库，促销条件"
+  },
+  {
+    "offerId": "JC-029-P02-O01",
+    "planRowId": "JC-029-P02",
+    "unitRaw": "元",
+    "amount": "19.88",
+    "period": "月",
+    "monthlyEquivalent": "19.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P02-O02",
+    "planRowId": "JC-029-P02",
+    "unitRaw": "元",
+    "amount": "53.88",
+    "period": "季",
+    "monthlyEquivalent": "17.96",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P02-O03",
+    "planRowId": "JC-029-P02",
+    "unitRaw": "元",
+    "amount": "101.88",
+    "period": "半年",
+    "monthlyEquivalent": "16.98",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P02-O04",
+    "planRowId": "JC-029-P02",
+    "unitRaw": "元",
+    "amount": "190.88",
+    "period": "年",
+    "monthlyEquivalent": "15.91",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P03-O01",
+    "planRowId": "JC-029-P03",
+    "unitRaw": "元",
+    "amount": "24.88",
+    "period": "月",
+    "monthlyEquivalent": "24.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P03-O02",
+    "planRowId": "JC-029-P03",
+    "unitRaw": "元",
+    "amount": "67.88",
+    "period": "季",
+    "monthlyEquivalent": "22.63",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P03-O03",
+    "planRowId": "JC-029-P03",
+    "unitRaw": "元",
+    "amount": "126.88",
+    "period": "半年",
+    "monthlyEquivalent": "21.15",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P03-O04",
+    "planRowId": "JC-029-P03",
+    "unitRaw": "元",
+    "amount": "238.88",
+    "period": "年",
+    "monthlyEquivalent": "19.91",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P04-O01",
+    "planRowId": "JC-029-P04",
+    "unitRaw": "元",
+    "amount": "38.88",
+    "period": "月",
+    "monthlyEquivalent": "38.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P04-O02",
+    "planRowId": "JC-029-P04",
+    "unitRaw": "元",
+    "amount": "104.88",
+    "period": "季",
+    "monthlyEquivalent": "34.96",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P04-O03",
+    "planRowId": "JC-029-P04",
+    "unitRaw": "元",
+    "amount": "198.88",
+    "period": "半年",
+    "monthlyEquivalent": "33.15",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P04-O04",
+    "planRowId": "JC-029-P04",
+    "unitRaw": "元",
+    "amount": "373.88",
+    "period": "年",
+    "monthlyEquivalent": "31.16",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P05-O01",
+    "planRowId": "JC-029-P05",
+    "unitRaw": "元",
+    "amount": "68.88",
+    "period": "月",
+    "monthlyEquivalent": "68.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P05-O02",
+    "planRowId": "JC-029-P05",
+    "unitRaw": "元",
+    "amount": "185.88",
+    "period": "季",
+    "monthlyEquivalent": "61.96",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P05-O03",
+    "planRowId": "JC-029-P05",
+    "unitRaw": "元",
+    "amount": "351.88",
+    "period": "半年",
+    "monthlyEquivalent": "58.65",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P05-O04",
+    "planRowId": "JC-029-P05",
+    "unitRaw": "元",
+    "amount": "661.88",
+    "period": "年",
+    "monthlyEquivalent": "55.16",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P06-O01",
+    "planRowId": "JC-029-P06",
+    "unitRaw": "元",
+    "amount": "99",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P07-O01",
+    "planRowId": "JC-029-P07",
+    "unitRaw": "元",
+    "amount": "298",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-029-P08-O01",
+    "planRowId": "JC-029-P08",
+    "unitRaw": "元",
+    "amount": "489",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-030-P01-O01",
+    "planRowId": "JC-030-P01",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-030-P03-O01",
+    "planRowId": "JC-030-P03",
+    "unitRaw": "元",
+    "amount": "29",
+    "period": "月",
+    "monthlyEquivalent": "29.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-030-P05-O01",
+    "planRowId": "JC-030-P05",
+    "unitRaw": "元",
+    "amount": "52",
+    "period": "月",
+    "monthlyEquivalent": "52.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-030-P06-O01",
+    "planRowId": "JC-030-P06",
+    "unitRaw": "元",
+    "amount": "69",
+    "period": "月",
+    "monthlyEquivalent": "69.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-030-P07-O01",
+    "planRowId": "JC-030-P07",
+    "unitRaw": "元",
+    "amount": "128",
+    "period": "月",
+    "monthlyEquivalent": "128.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-030-P08-O01",
+    "planRowId": "JC-030-P08",
+    "unitRaw": "元",
+    "amount": "39",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-030-P09-O01",
+    "planRowId": "JC-030-P09",
+    "unitRaw": "元",
+    "amount": "86",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-030-P10-O01",
+    "planRowId": "JC-030-P10",
+    "unitRaw": "元",
+    "amount": "299",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-031-P01-O01",
+    "planRowId": "JC-031-P01",
+    "unitRaw": "元",
+    "amount": "89",
+    "period": "年",
+    "monthlyEquivalent": "7.42",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-031-P02-O01",
+    "planRowId": "JC-031-P02",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-031-P03-O01",
+    "planRowId": "JC-031-P03",
+    "unitRaw": "元",
+    "amount": "60",
+    "period": "月",
+    "monthlyEquivalent": "60.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-031-P04-O01",
+    "planRowId": "JC-031-P04",
+    "unitRaw": "元",
+    "amount": "110",
+    "period": "月",
+    "monthlyEquivalent": "110.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-031-P05-O01",
+    "planRowId": "JC-031-P05",
+    "unitRaw": "元",
+    "amount": "190",
+    "period": "月",
+    "monthlyEquivalent": "190.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-031-P06-O01",
+    "planRowId": "JC-031-P06",
+    "unitRaw": "元",
+    "amount": "169",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-031-P07-O01",
+    "planRowId": "JC-031-P07",
+    "unitRaw": "元",
+    "amount": "449",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-031-P08-O01",
+    "planRowId": "JC-031-P08",
+    "unitRaw": "元",
+    "amount": "849",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-031-P09-O01",
+    "planRowId": "JC-031-P09",
+    "unitRaw": "元",
+    "amount": "680",
+    "period": "月",
+    "monthlyEquivalent": "680.00",
+    "priceStatus": "display_only",
+    "sourceTags": "资料已批准入库，定制/展示"
+  },
+  {
+    "offerId": "JC-032-P01-O01",
+    "planRowId": "JC-032-P01",
+    "unitRaw": "元",
+    "amount": "99",
+    "period": "年",
+    "monthlyEquivalent": "8.25",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-032-P02-O01",
+    "planRowId": "JC-032-P02",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "月",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-032-P03-O01",
+    "planRowId": "JC-032-P03",
+    "unitRaw": "元",
+    "amount": "50",
+    "period": "月",
+    "monthlyEquivalent": "50.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-032-P04-O01",
+    "planRowId": "JC-032-P04",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "月",
+    "monthlyEquivalent": "100.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-032-P05-O01",
+    "planRowId": "JC-032-P05",
+    "unitRaw": "元",
+    "amount": "180",
+    "period": "月",
+    "monthlyEquivalent": "180.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-032-P06-O01",
+    "planRowId": "JC-032-P06",
+    "unitRaw": "元",
+    "amount": "199",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-032-P07-O01",
+    "planRowId": "JC-032-P07",
+    "unitRaw": "元",
+    "amount": "499",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-032-P08-O01",
+    "planRowId": "JC-032-P08",
+    "unitRaw": "元",
+    "amount": "899",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-032-P09-O01",
+    "planRowId": "JC-032-P09",
+    "unitRaw": "元",
+    "amount": "680",
+    "period": "月",
+    "monthlyEquivalent": "680.00",
+    "priceStatus": "display_only",
+    "sourceTags": "资料已批准入库，定制/展示"
+  },
+  {
+    "offerId": "JC-033-P01-O01",
+    "planRowId": "JC-033-P01",
+    "unitRaw": "元",
+    "amount": "119",
+    "period": "年",
+    "monthlyEquivalent": "9.92",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-033-P02-O01",
+    "planRowId": "JC-033-P02",
+    "unitRaw": "元",
+    "amount": "30",
+    "period": "月",
+    "monthlyEquivalent": "30.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-033-P03-O01",
+    "planRowId": "JC-033-P03",
+    "unitRaw": "元",
+    "amount": "70",
+    "period": "月",
+    "monthlyEquivalent": "70.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-033-P04-O01",
+    "planRowId": "JC-033-P04",
+    "unitRaw": "元",
+    "amount": "120",
+    "period": "月",
+    "monthlyEquivalent": "120.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-033-P05-O01",
+    "planRowId": "JC-033-P05",
+    "unitRaw": "元",
+    "amount": "200",
+    "period": "月",
+    "monthlyEquivalent": "200.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-033-P06-O01",
+    "planRowId": "JC-033-P06",
+    "unitRaw": "元",
+    "amount": "239",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库，口径说明"
+  },
+  {
+    "offerId": "JC-033-P07-O01",
+    "planRowId": "JC-033-P07",
+    "unitRaw": "元",
+    "amount": "569",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-033-P08-O01",
+    "planRowId": "JC-033-P08",
+    "unitRaw": "元",
+    "amount": "1099",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-033-P09-O01",
+    "planRowId": "JC-033-P09",
+    "unitRaw": "元",
+    "amount": "680",
+    "period": "月",
+    "monthlyEquivalent": "680.00",
+    "priceStatus": "display_only",
+    "sourceTags": "资料已批准入库，定制/展示"
+  },
+  {
+    "offerId": "JC-034-P01-O01",
+    "planRowId": "JC-034-P01",
+    "unitRaw": "元",
+    "amount": "15",
+    "period": "月",
+    "monthlyEquivalent": "15.00",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、促销条件、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P02-O01",
+    "planRowId": "JC-034-P02",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P03-O01",
+    "planRowId": "JC-034-P03",
+    "unitRaw": "元",
+    "amount": "50",
+    "period": "月",
+    "monthlyEquivalent": "50.00",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P04-O01",
+    "planRowId": "JC-034-P04",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "月",
+    "monthlyEquivalent": "100.00",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P05-O01",
+    "planRowId": "JC-034-P05",
+    "unitRaw": "元",
+    "amount": "200",
+    "period": "月",
+    "monthlyEquivalent": "200.00",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P06-O01",
+    "planRowId": "JC-034-P06",
+    "unitRaw": "元",
+    "amount": "70",
+    "period": "季",
+    "monthlyEquivalent": "23.33",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P07-O01",
+    "planRowId": "JC-034-P07",
+    "unitRaw": "元",
+    "amount": "145",
+    "period": "季",
+    "monthlyEquivalent": "48.33",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P08-O01",
+    "planRowId": "JC-034-P08",
+    "unitRaw": "元",
+    "amount": "290",
+    "period": "季",
+    "monthlyEquivalent": "96.67",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P09-O01",
+    "planRowId": "JC-034-P09",
+    "unitRaw": "元",
+    "amount": "580",
+    "period": "季",
+    "monthlyEquivalent": "193.33",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P10-O01",
+    "planRowId": "JC-034-P10",
+    "unitRaw": "元",
+    "amount": "130",
+    "period": "半年",
+    "monthlyEquivalent": "21.67",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P11-O01",
+    "planRowId": "JC-034-P11",
+    "unitRaw": "元",
+    "amount": "280",
+    "period": "半年",
+    "monthlyEquivalent": "46.67",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P12-O01",
+    "planRowId": "JC-034-P12",
+    "unitRaw": "元",
+    "amount": "580",
+    "period": "半年",
+    "monthlyEquivalent": "96.67",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P13-O01",
+    "planRowId": "JC-034-P13",
+    "unitRaw": "元",
+    "amount": "1150",
+    "period": "半年",
+    "monthlyEquivalent": "191.67",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P14-O01",
+    "planRowId": "JC-034-P14",
+    "unitRaw": "元",
+    "amount": "108",
+    "period": "年",
+    "monthlyEquivalent": "9.00",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、促销条件、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P15-O01",
+    "planRowId": "JC-034-P15",
+    "unitRaw": "元",
+    "amount": "270",
+    "period": "年",
+    "monthlyEquivalent": "22.50",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P16-O01",
+    "planRowId": "JC-034-P16",
+    "unitRaw": "元",
+    "amount": "570",
+    "period": "年",
+    "monthlyEquivalent": "47.50",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P17-O01",
+    "planRowId": "JC-034-P17",
+    "unitRaw": "元",
+    "amount": "1100",
+    "period": "年",
+    "monthlyEquivalent": "91.67",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-034-P18-O01",
+    "planRowId": "JC-034-P18",
+    "unitRaw": "元",
+    "amount": "2300",
+    "period": "年",
+    "monthlyEquivalent": "191.67",
+    "priceStatus": "historical",
+    "sourceTags": "资料已批准入库，历史、入口获项目方批准"
+  },
+  {
+    "offerId": "JC-035-P01-O01",
+    "planRowId": "JC-035-P01",
+    "unitRaw": "元",
+    "amount": "1",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-035-P02-O01",
+    "planRowId": "JC-035-P02",
+    "unitRaw": "元",
+    "amount": "14.9",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-035-P03-O01",
+    "planRowId": "JC-035-P03",
+    "unitRaw": "元",
+    "amount": "42",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-035-P04-O01",
+    "planRowId": "JC-035-P04",
+    "unitRaw": "元",
+    "amount": "69",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-035-P05-O01",
+    "planRowId": "JC-035-P05",
+    "unitRaw": "元",
+    "amount": "138",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-035-P06-O01",
+    "planRowId": "JC-035-P06",
+    "unitRaw": "元",
+    "amount": "279",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-035-P07-O01",
+    "planRowId": "JC-035-P07",
+    "unitRaw": "元",
+    "amount": "688",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-036-P01-O01",
+    "planRowId": "JC-036-P01",
+    "unitRaw": "元",
+    "amount": "2",
+    "period": "月",
+    "monthlyEquivalent": "2.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-036-P02-O01",
+    "planRowId": "JC-036-P02",
+    "unitRaw": "元",
+    "amount": "4",
+    "period": "月",
+    "monthlyEquivalent": "4.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-036-P03-O01",
+    "planRowId": "JC-036-P03",
+    "unitRaw": "元",
+    "amount": "6",
+    "period": "月",
+    "monthlyEquivalent": "6.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-036-P04-O01",
+    "planRowId": "JC-036-P04",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "月",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-036-P05-O01",
+    "planRowId": "JC-036-P05",
+    "unitRaw": "元",
+    "amount": "30",
+    "period": "月",
+    "monthlyEquivalent": "30.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-036-P06-O01",
+    "planRowId": "JC-036-P06",
+    "unitRaw": "元",
+    "amount": "260",
+    "period": "月",
+    "monthlyEquivalent": "260.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-036-P07-O01",
+    "planRowId": "JC-036-P07",
+    "unitRaw": "元",
+    "amount": "149",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-036-P08-O01",
+    "planRowId": "JC-036-P08",
+    "unitRaw": "元",
+    "amount": "249",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-036-P09-O01",
+    "planRowId": "JC-036-P09",
+    "unitRaw": "元",
+    "amount": "499",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-036-P10-O01",
+    "planRowId": "JC-036-P10",
+    "unitRaw": "元",
+    "amount": "888",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-036-P11-O01",
+    "planRowId": "JC-036-P11",
+    "unitRaw": "元",
+    "amount": "89",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-036-P12-O01",
+    "planRowId": "JC-036-P12",
+    "unitRaw": "元",
+    "amount": "21",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-037-P01-O01",
+    "planRowId": "JC-037-P01",
+    "unitRaw": "元",
+    "amount": "3.8",
+    "period": "月",
+    "monthlyEquivalent": "3.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-037-P02-O01",
+    "planRowId": "JC-037-P02",
+    "unitRaw": "元",
+    "amount": "5.8",
+    "period": "月",
+    "monthlyEquivalent": "5.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-037-P03-O01",
+    "planRowId": "JC-037-P03",
+    "unitRaw": "元",
+    "amount": "8.8",
+    "period": "月",
+    "monthlyEquivalent": "8.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-037-P04-O01",
+    "planRowId": "JC-037-P04",
+    "unitRaw": "元",
+    "amount": "10.8",
+    "period": "月",
+    "monthlyEquivalent": "10.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-037-P05-O01",
+    "planRowId": "JC-037-P05",
+    "unitRaw": "元",
+    "amount": "13.8",
+    "period": "月",
+    "monthlyEquivalent": "13.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-037-P06-O01",
+    "planRowId": "JC-037-P06",
+    "unitRaw": "元",
+    "amount": "28.8",
+    "period": "月",
+    "monthlyEquivalent": "28.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-037-P07-O01",
+    "planRowId": "JC-037-P07",
+    "unitRaw": "元",
+    "amount": "9.8",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-037-P08-O01",
+    "planRowId": "JC-037-P08",
+    "unitRaw": "元",
+    "amount": "19.8",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-037-P09-O01",
+    "planRowId": "JC-037-P09",
+    "unitRaw": "元",
+    "amount": "38.8",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-038-P01-O01",
+    "planRowId": "JC-038-P01",
+    "unitRaw": "元",
+    "amount": "1",
+    "period": "1天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-038-P02-O01",
+    "planRowId": "JC-038-P02",
+    "unitRaw": "元",
+    "amount": "12",
+    "period": "月",
+    "monthlyEquivalent": "12.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-038-P02-O02",
+    "planRowId": "JC-038-P02",
+    "unitRaw": "元",
+    "amount": "30",
+    "period": "季",
+    "monthlyEquivalent": "10.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-038-P02-O03",
+    "planRowId": "JC-038-P02",
+    "unitRaw": "元",
+    "amount": "60",
+    "period": "半年",
+    "monthlyEquivalent": "10.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-038-P02-O04",
+    "planRowId": "JC-038-P02",
+    "unitRaw": "元",
+    "amount": "108",
+    "period": "年",
+    "monthlyEquivalent": "9.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-039-P01-O01",
+    "planRowId": "JC-039-P01",
+    "unitRaw": "元",
+    "amount": "29",
+    "period": "月",
+    "monthlyEquivalent": "29.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-039-P02-O01",
+    "planRowId": "JC-039-P02",
+    "unitRaw": "元",
+    "amount": "126",
+    "period": "月",
+    "monthlyEquivalent": "126.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-039-P03-O01",
+    "planRowId": "JC-039-P03",
+    "unitRaw": "元",
+    "amount": "299",
+    "period": "月",
+    "monthlyEquivalent": "299.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P01-O01",
+    "planRowId": "JC-040-P01",
+    "unitRaw": "元",
+    "amount": "12",
+    "period": "年",
+    "monthlyEquivalent": "1.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P02-O01",
+    "planRowId": "JC-040-P02",
+    "unitRaw": "元",
+    "amount": "24",
+    "period": "年",
+    "monthlyEquivalent": "2.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P03-O01",
+    "planRowId": "JC-040-P03",
+    "unitRaw": "元",
+    "amount": "48",
+    "period": "年",
+    "monthlyEquivalent": "4.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P04-O01",
+    "planRowId": "JC-040-P04",
+    "unitRaw": "元",
+    "amount": "10",
+    "period": "月",
+    "monthlyEquivalent": "10.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P05-O01",
+    "planRowId": "JC-040-P05",
+    "unitRaw": "元",
+    "amount": "15",
+    "period": "月",
+    "monthlyEquivalent": "15.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P06-O01",
+    "planRowId": "JC-040-P06",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "月",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P07-O01",
+    "planRowId": "JC-040-P07",
+    "unitRaw": "元",
+    "amount": "1",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P08-O01",
+    "planRowId": "JC-040-P08",
+    "unitRaw": "元",
+    "amount": "10",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P09-O01",
+    "planRowId": "JC-040-P09",
+    "unitRaw": "元",
+    "amount": "15",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P10-O01",
+    "planRowId": "JC-040-P10",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P11-O01",
+    "planRowId": "JC-040-P11",
+    "unitRaw": "元",
+    "amount": "40",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P12-O01",
+    "planRowId": "JC-040-P12",
+    "unitRaw": "元",
+    "amount": "80",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P13-O01",
+    "planRowId": "JC-040-P13",
+    "unitRaw": "元",
+    "amount": "150",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-040-P14-O01",
+    "planRowId": "JC-040-P14",
+    "unitRaw": "元",
+    "amount": "300",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-041-P01-O01",
+    "planRowId": "JC-041-P01",
+    "unitRaw": "元",
+    "amount": "77",
+    "period": "年",
+    "monthlyEquivalent": "6.42",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-041-P02-O01",
+    "planRowId": "JC-041-P02",
+    "unitRaw": "元",
+    "amount": "15",
+    "period": "月",
+    "monthlyEquivalent": "15.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-041-P03-O01",
+    "planRowId": "JC-041-P03",
+    "unitRaw": "元",
+    "amount": "35",
+    "period": "月",
+    "monthlyEquivalent": "35.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-041-P04-O01",
+    "planRowId": "JC-041-P04",
+    "unitRaw": "元",
+    "amount": "75",
+    "period": "月",
+    "monthlyEquivalent": "75.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-042-P01-O01",
+    "planRowId": "JC-042-P01",
+    "unitRaw": "元",
+    "amount": "2",
+    "period": "月",
+    "monthlyEquivalent": "2.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-042-P02-O01",
+    "planRowId": "JC-042-P02",
+    "unitRaw": "元",
+    "amount": "6",
+    "period": "月",
+    "monthlyEquivalent": "6.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-042-P03-O01",
+    "planRowId": "JC-042-P03",
+    "unitRaw": "元",
+    "amount": "18",
+    "period": "月",
+    "monthlyEquivalent": "18.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-042-P04-O01",
+    "planRowId": "JC-042-P04",
+    "unitRaw": "元",
+    "amount": "35",
+    "period": "月",
+    "monthlyEquivalent": "35.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-042-P05-O01",
+    "planRowId": "JC-042-P05",
+    "unitRaw": "元",
+    "amount": "11.88",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-042-P06-O01",
+    "planRowId": "JC-042-P06",
+    "unitRaw": "元",
+    "amount": "19.88",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-042-P07-O01",
+    "planRowId": "JC-042-P07",
+    "unitRaw": "元",
+    "amount": "59.88",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-043-P01-O01",
+    "planRowId": "JC-043-P01",
+    "unitRaw": "美元",
+    "amount": "1",
+    "period": "月",
+    "monthlyEquivalent": "1.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-043-P01-O02",
+    "planRowId": "JC-043-P01",
+    "unitRaw": "美元",
+    "amount": "2.70",
+    "period": "季",
+    "monthlyEquivalent": "0.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-043-P01-O03",
+    "planRowId": "JC-043-P01",
+    "unitRaw": "美元",
+    "amount": "9.60",
+    "period": "年",
+    "monthlyEquivalent": "0.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-043-P02-O01",
+    "planRowId": "JC-043-P02",
+    "unitRaw": "美元",
+    "amount": "2",
+    "period": "月",
+    "monthlyEquivalent": "2.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-043-P02-O02",
+    "planRowId": "JC-043-P02",
+    "unitRaw": "美元",
+    "amount": "5.40",
+    "period": "季",
+    "monthlyEquivalent": "1.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-043-P02-O03",
+    "planRowId": "JC-043-P02",
+    "unitRaw": "美元",
+    "amount": "19.20",
+    "period": "年",
+    "monthlyEquivalent": "1.60",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-043-P03-O01",
+    "planRowId": "JC-043-P03",
+    "unitRaw": "美元",
+    "amount": "3",
+    "period": "月",
+    "monthlyEquivalent": "3.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-043-P03-O02",
+    "planRowId": "JC-043-P03",
+    "unitRaw": "美元",
+    "amount": "8.10",
+    "period": "季",
+    "monthlyEquivalent": "2.70",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-043-P03-O03",
+    "planRowId": "JC-043-P03",
+    "unitRaw": "美元",
+    "amount": "28.80",
+    "period": "年",
+    "monthlyEquivalent": "2.40",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-044-P01-O01",
+    "planRowId": "JC-044-P01",
+    "unitRaw": "元",
+    "amount": "58",
+    "period": "年",
+    "monthlyEquivalent": "4.83",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-044-P02-O01",
+    "planRowId": "JC-044-P02",
+    "unitRaw": "元",
+    "amount": "23",
+    "period": "季",
+    "monthlyEquivalent": "7.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-044-P03-O01",
+    "planRowId": "JC-044-P03",
+    "unitRaw": "元",
+    "amount": "12",
+    "period": "月",
+    "monthlyEquivalent": "12.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-044-P04-O01",
+    "planRowId": "JC-044-P04",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "月",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-044-P05-O01",
+    "planRowId": "JC-044-P05",
+    "unitRaw": "元",
+    "amount": "30",
+    "period": "月",
+    "monthlyEquivalent": "30.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-044-P06-O01",
+    "planRowId": "JC-044-P06",
+    "unitRaw": "元",
+    "amount": "57",
+    "period": "月",
+    "monthlyEquivalent": "57.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P01-O01",
+    "planRowId": "JC-045-P01",
+    "unitRaw": "元",
+    "amount": "102",
+    "period": "年",
+    "monthlyEquivalent": "8.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P02-O01",
+    "planRowId": "JC-045-P02",
+    "unitRaw": "元",
+    "amount": "8",
+    "period": "月",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P02-O02",
+    "planRowId": "JC-045-P02",
+    "unitRaw": "元",
+    "amount": "24",
+    "period": "季",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P02-O03",
+    "planRowId": "JC-045-P02",
+    "unitRaw": "元",
+    "amount": "48",
+    "period": "半年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P02-O04",
+    "planRowId": "JC-045-P02",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P03-O01",
+    "planRowId": "JC-045-P03",
+    "unitRaw": "元",
+    "amount": "15",
+    "period": "月",
+    "monthlyEquivalent": "15.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P03-O02",
+    "planRowId": "JC-045-P03",
+    "unitRaw": "元",
+    "amount": "88",
+    "period": "半年",
+    "monthlyEquivalent": "14.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P03-O03",
+    "planRowId": "JC-045-P03",
+    "unitRaw": "元",
+    "amount": "170",
+    "period": "年",
+    "monthlyEquivalent": "14.17",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P04-O01",
+    "planRowId": "JC-045-P04",
+    "unitRaw": "元",
+    "amount": "30",
+    "period": "月",
+    "monthlyEquivalent": "30.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P04-O02",
+    "planRowId": "JC-045-P04",
+    "unitRaw": "元",
+    "amount": "89",
+    "period": "季",
+    "monthlyEquivalent": "29.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P04-O03",
+    "planRowId": "JC-045-P04",
+    "unitRaw": "元",
+    "amount": "178",
+    "period": "半年",
+    "monthlyEquivalent": "29.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P04-O04",
+    "planRowId": "JC-045-P04",
+    "unitRaw": "元",
+    "amount": "350",
+    "period": "年",
+    "monthlyEquivalent": "29.17",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P05-O01",
+    "planRowId": "JC-045-P05",
+    "unitRaw": "元",
+    "amount": "45",
+    "period": "月",
+    "monthlyEquivalent": "45.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P05-O02",
+    "planRowId": "JC-045-P05",
+    "unitRaw": "元",
+    "amount": "134",
+    "period": "季",
+    "monthlyEquivalent": "44.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P05-O03",
+    "planRowId": "JC-045-P05",
+    "unitRaw": "元",
+    "amount": "268",
+    "period": "半年",
+    "monthlyEquivalent": "44.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P05-O04",
+    "planRowId": "JC-045-P05",
+    "unitRaw": "元",
+    "amount": "529.97",
+    "period": "年",
+    "monthlyEquivalent": "44.16",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P06-O01",
+    "planRowId": "JC-045-P06",
+    "unitRaw": "元",
+    "amount": "75",
+    "period": "月",
+    "monthlyEquivalent": "75.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P06-O02",
+    "planRowId": "JC-045-P06",
+    "unitRaw": "元",
+    "amount": "224",
+    "period": "季",
+    "monthlyEquivalent": "74.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P06-O03",
+    "planRowId": "JC-045-P06",
+    "unitRaw": "元",
+    "amount": "448",
+    "period": "半年",
+    "monthlyEquivalent": "74.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P06-O04",
+    "planRowId": "JC-045-P06",
+    "unitRaw": "元",
+    "amount": "890",
+    "period": "年",
+    "monthlyEquivalent": "74.17",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P07-O01",
+    "planRowId": "JC-045-P07",
+    "unitRaw": "元",
+    "amount": "160",
+    "period": "月",
+    "monthlyEquivalent": "160.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P07-O02",
+    "planRowId": "JC-045-P07",
+    "unitRaw": "元",
+    "amount": "494",
+    "period": "季",
+    "monthlyEquivalent": "164.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P07-O03",
+    "planRowId": "JC-045-P07",
+    "unitRaw": "元",
+    "amount": "968",
+    "period": "半年",
+    "monthlyEquivalent": "161.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P07-O04",
+    "planRowId": "JC-045-P07",
+    "unitRaw": "元",
+    "amount": "1970",
+    "period": "年",
+    "monthlyEquivalent": "164.17",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P08-O01",
+    "planRowId": "JC-045-P08",
+    "unitRaw": "元",
+    "amount": "960",
+    "period": "月",
+    "monthlyEquivalent": "960.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P08-O02",
+    "planRowId": "JC-045-P08",
+    "unitRaw": "元",
+    "amount": "2895",
+    "period": "季",
+    "monthlyEquivalent": "965.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P09-O01",
+    "planRowId": "JC-045-P09",
+    "unitRaw": "元",
+    "amount": "75",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P10-O01",
+    "planRowId": "JC-045-P10",
+    "unitRaw": "元",
+    "amount": "135",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P11-O01",
+    "planRowId": "JC-045-P11",
+    "unitRaw": "元",
+    "amount": "260",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P12-O01",
+    "planRowId": "JC-045-P12",
+    "unitRaw": "元",
+    "amount": "520",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-045-P13-O01",
+    "planRowId": "JC-045-P13",
+    "unitRaw": "元",
+    "amount": "1",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-046-P01-O01",
+    "planRowId": "JC-046-P01",
+    "unitRaw": "元",
+    "amount": "11.8",
+    "period": "30天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-046-P02-O01",
+    "planRowId": "JC-046-P02",
+    "unitRaw": "元",
+    "amount": "22.8",
+    "period": "30天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-046-P03-O01",
+    "planRowId": "JC-046-P03",
+    "unitRaw": "元",
+    "amount": "41.8",
+    "period": "30天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-046-P04-O01",
+    "planRowId": "JC-046-P04",
+    "unitRaw": "元",
+    "amount": "128",
+    "period": "30天",
+    "monthlyEquivalent": null,
+    "priceStatus": "display_only",
+    "sourceTags": "资料已批准入库，定制/展示"
+  },
+  {
+    "offerId": "JC-046-P05-O01",
+    "planRowId": "JC-046-P05",
+    "unitRaw": "元",
+    "amount": "19.8",
+    "period": "年",
+    "monthlyEquivalent": "1.65",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-046-P06-O01",
+    "planRowId": "JC-046-P06",
+    "unitRaw": "元",
+    "amount": "18.8",
+    "period": "92天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-046-P07-O01",
+    "planRowId": "JC-046-P07",
+    "unitRaw": "元",
+    "amount": "128",
+    "period": "92天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P01-O01",
+    "planRowId": "JC-047-P01",
+    "unitRaw": "元",
+    "amount": "13",
+    "period": "年",
+    "monthlyEquivalent": "1.08",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P01-O02",
+    "planRowId": "JC-047-P01",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "两年",
+    "monthlyEquivalent": "1.04",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P01-O03",
+    "planRowId": "JC-047-P01",
+    "unitRaw": "元",
+    "amount": "35",
+    "period": "三年",
+    "monthlyEquivalent": "0.97",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P02-O01",
+    "planRowId": "JC-047-P02",
+    "unitRaw": "元",
+    "amount": "12",
+    "period": "季",
+    "monthlyEquivalent": "4.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P02-O02",
+    "planRowId": "JC-047-P02",
+    "unitRaw": "元",
+    "amount": "18",
+    "period": "半年",
+    "monthlyEquivalent": "3.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P02-O03",
+    "planRowId": "JC-047-P02",
+    "unitRaw": "元",
+    "amount": "34",
+    "period": "年",
+    "monthlyEquivalent": "2.83",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P02-O04",
+    "planRowId": "JC-047-P02",
+    "unitRaw": "元",
+    "amount": "98",
+    "period": "三年",
+    "monthlyEquivalent": "2.72",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P03-O01",
+    "planRowId": "JC-047-P03",
+    "unitRaw": "元",
+    "amount": "12",
+    "period": "月",
+    "monthlyEquivalent": "12.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P03-O02",
+    "planRowId": "JC-047-P03",
+    "unitRaw": "元",
+    "amount": "32",
+    "period": "季",
+    "monthlyEquivalent": "10.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P03-O03",
+    "planRowId": "JC-047-P03",
+    "unitRaw": "元",
+    "amount": "58",
+    "period": "半年",
+    "monthlyEquivalent": "9.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P03-O04",
+    "planRowId": "JC-047-P03",
+    "unitRaw": "元",
+    "amount": "112",
+    "period": "年",
+    "monthlyEquivalent": "9.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P03-O05",
+    "planRowId": "JC-047-P03",
+    "unitRaw": "元",
+    "amount": "210",
+    "period": "两年",
+    "monthlyEquivalent": "8.75",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P03-O06",
+    "planRowId": "JC-047-P03",
+    "unitRaw": "元",
+    "amount": "280",
+    "period": "三年",
+    "monthlyEquivalent": "7.78",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-047-P04-O01",
+    "planRowId": "JC-047-P04",
+    "unitRaw": "元",
+    "amount": "99",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-048-P01-O01",
+    "planRowId": "JC-048-P01",
+    "unitRaw": "元",
+    "amount": "24",
+    "period": "年",
+    "monthlyEquivalent": "2.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-048-P02-O01",
+    "planRowId": "JC-048-P02",
+    "unitRaw": "元",
+    "amount": "48",
+    "period": "年",
+    "monthlyEquivalent": "4.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-048-P03-O01",
+    "planRowId": "JC-048-P03",
+    "unitRaw": "元",
+    "amount": "88",
+    "period": "年",
+    "monthlyEquivalent": "7.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-048-P04-O01",
+    "planRowId": "JC-048-P04",
+    "unitRaw": "元",
+    "amount": "138",
+    "period": "年",
+    "monthlyEquivalent": "11.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-049-P01-O01",
+    "planRowId": "JC-049-P01",
+    "unitRaw": "元",
+    "amount": "155",
+    "period": "年",
+    "monthlyEquivalent": "12.92",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-049-P02-O01",
+    "planRowId": "JC-049-P02",
+    "unitRaw": "元",
+    "amount": "72",
+    "period": "季",
+    "monthlyEquivalent": "24.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-049-P03-O01",
+    "planRowId": "JC-049-P03",
+    "unitRaw": "元",
+    "amount": "50",
+    "period": "月",
+    "monthlyEquivalent": "50.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-049-P04-O01",
+    "planRowId": "JC-049-P04",
+    "unitRaw": "元",
+    "amount": "70",
+    "period": "月",
+    "monthlyEquivalent": "70.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-049-P05-O01",
+    "planRowId": "JC-049-P05",
+    "unitRaw": "元",
+    "amount": "110",
+    "period": "月",
+    "monthlyEquivalent": "110.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-049-P06-O01",
+    "planRowId": "JC-049-P06",
+    "unitRaw": "元",
+    "amount": "210",
+    "period": "月",
+    "monthlyEquivalent": "210.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-050-P01-O01",
+    "planRowId": "JC-050-P01",
+    "unitRaw": "元",
+    "amount": "7",
+    "period": "月",
+    "monthlyEquivalent": "7.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-050-P02-O01",
+    "planRowId": "JC-050-P02",
+    "unitRaw": "元",
+    "amount": "14",
+    "period": "月",
+    "monthlyEquivalent": "14.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-050-P03-O01",
+    "planRowId": "JC-050-P03",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "月",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-050-P04-O01",
+    "planRowId": "JC-050-P04",
+    "unitRaw": "元",
+    "amount": "77",
+    "period": "两年",
+    "monthlyEquivalent": "3.21",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-050-P05-O01",
+    "planRowId": "JC-050-P05",
+    "unitRaw": "元",
+    "amount": "24",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-050-P06-O01",
+    "planRowId": "JC-050-P06",
+    "unitRaw": "元",
+    "amount": "48",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-050-P07-O01",
+    "planRowId": "JC-050-P07",
+    "unitRaw": "元",
+    "amount": "68",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-051-P01-O01",
+    "planRowId": "JC-051-P01",
+    "unitRaw": "元",
+    "amount": "88",
+    "period": "年",
+    "monthlyEquivalent": "7.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-051-P02-O01",
+    "planRowId": "JC-051-P02",
+    "unitRaw": "元",
+    "amount": "19.9",
+    "period": "月",
+    "monthlyEquivalent": "19.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-051-P03-O01",
+    "planRowId": "JC-051-P03",
+    "unitRaw": "元",
+    "amount": "69",
+    "period": "季",
+    "monthlyEquivalent": "23.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-051-P04-O01",
+    "planRowId": "JC-051-P04",
+    "unitRaw": "元",
+    "amount": "199",
+    "period": "年",
+    "monthlyEquivalent": "16.58",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-051-P05-O01",
+    "planRowId": "JC-051-P05",
+    "unitRaw": "元",
+    "amount": "299",
+    "period": "年",
+    "monthlyEquivalent": "24.92",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-052-P01-O01",
+    "planRowId": "JC-052-P01",
+    "unitRaw": "元",
+    "amount": "69.99",
+    "period": "季",
+    "monthlyEquivalent": "23.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-052-P02-O01",
+    "planRowId": "JC-052-P02",
+    "unitRaw": "元",
+    "amount": "119.99",
+    "period": "季",
+    "monthlyEquivalent": "40.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-052-P03-O01",
+    "planRowId": "JC-052-P03",
+    "unitRaw": "元",
+    "amount": "199.99",
+    "period": "季",
+    "monthlyEquivalent": "66.66",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-053-P01-O01",
+    "planRowId": "JC-053-P01",
+    "unitRaw": "元",
+    "amount": "14.90",
+    "period": "月",
+    "monthlyEquivalent": "14.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P01-O01",
+    "planRowId": "JC-054-P01",
+    "unitRaw": "元",
+    "amount": "16.8",
+    "period": "月",
+    "monthlyEquivalent": "16.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P01-O02",
+    "planRowId": "JC-054-P01",
+    "unitRaw": "元",
+    "amount": "48.8",
+    "period": "季",
+    "monthlyEquivalent": "16.27",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P01-O03",
+    "planRowId": "JC-054-P01",
+    "unitRaw": "元",
+    "amount": "172.8",
+    "period": "年",
+    "monthlyEquivalent": "14.40",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P02-O01",
+    "planRowId": "JC-054-P02",
+    "unitRaw": "元",
+    "amount": "31.8",
+    "period": "月",
+    "monthlyEquivalent": "31.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P02-O02",
+    "planRowId": "JC-054-P02",
+    "unitRaw": "元",
+    "amount": "91.8",
+    "period": "季",
+    "monthlyEquivalent": "30.60",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P02-O03",
+    "planRowId": "JC-054-P02",
+    "unitRaw": "元",
+    "amount": "324.8",
+    "period": "年",
+    "monthlyEquivalent": "27.07",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P03-O01",
+    "planRowId": "JC-054-P03",
+    "unitRaw": "元",
+    "amount": "32.8",
+    "period": "月",
+    "monthlyEquivalent": "32.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P03-O02",
+    "planRowId": "JC-054-P03",
+    "unitRaw": "元",
+    "amount": "93.8",
+    "period": "季",
+    "monthlyEquivalent": "31.27",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P03-O03",
+    "planRowId": "JC-054-P03",
+    "unitRaw": "元",
+    "amount": "333.8",
+    "period": "年",
+    "monthlyEquivalent": "27.82",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P04-O01",
+    "planRowId": "JC-054-P04",
+    "unitRaw": "元",
+    "amount": "108",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P05-O01",
+    "planRowId": "JC-054-P05",
+    "unitRaw": "元",
+    "amount": "208",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P06-O01",
+    "planRowId": "JC-054-P06",
+    "unitRaw": "元",
+    "amount": "13.8",
+    "period": "月",
+    "monthlyEquivalent": "13.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P06-O02",
+    "planRowId": "JC-054-P06",
+    "unitRaw": "元",
+    "amount": "26",
+    "period": "季",
+    "monthlyEquivalent": "8.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P06-O03",
+    "planRowId": "JC-054-P06",
+    "unitRaw": "元",
+    "amount": "138",
+    "period": "年",
+    "monthlyEquivalent": "11.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-054-P07-O01",
+    "planRowId": "JC-054-P07",
+    "unitRaw": "元",
+    "amount": "88",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-055-P01-O01",
+    "planRowId": "JC-055-P01",
+    "unitRaw": "元",
+    "amount": "15",
+    "period": "月",
+    "monthlyEquivalent": "15.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-055-P02-O01",
+    "planRowId": "JC-055-P02",
+    "unitRaw": "元",
+    "amount": "28",
+    "period": "月",
+    "monthlyEquivalent": "28.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-056-P01-O01",
+    "planRowId": "JC-056-P01",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-056-P02-O01",
+    "planRowId": "JC-056-P02",
+    "unitRaw": "元",
+    "amount": "50",
+    "period": "月",
+    "monthlyEquivalent": "50.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-056-P03-O01",
+    "planRowId": "JC-056-P03",
+    "unitRaw": "元",
+    "amount": "75",
+    "period": "月",
+    "monthlyEquivalent": "75.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-057-P01-O01",
+    "planRowId": "JC-057-P01",
+    "unitRaw": "元",
+    "amount": "6.8",
+    "period": "月",
+    "monthlyEquivalent": "6.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-057-P01-O02",
+    "planRowId": "JC-057-P01",
+    "unitRaw": "元",
+    "amount": "40.8",
+    "period": "半年",
+    "monthlyEquivalent": "6.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-057-P01-O03",
+    "planRowId": "JC-057-P01",
+    "unitRaw": "元",
+    "amount": "81.6",
+    "period": "年",
+    "monthlyEquivalent": "6.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-057-P02-O01",
+    "planRowId": "JC-057-P02",
+    "unitRaw": "元",
+    "amount": "10",
+    "period": "月",
+    "monthlyEquivalent": "10.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-057-P02-O02",
+    "planRowId": "JC-057-P02",
+    "unitRaw": "元",
+    "amount": "60",
+    "period": "半年",
+    "monthlyEquivalent": "10.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-057-P02-O03",
+    "planRowId": "JC-057-P02",
+    "unitRaw": "元",
+    "amount": "120",
+    "period": "年",
+    "monthlyEquivalent": "10.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-057-P03-O01",
+    "planRowId": "JC-057-P03",
+    "unitRaw": "元",
+    "amount": "24",
+    "period": "月",
+    "monthlyEquivalent": "24.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-057-P03-O02",
+    "planRowId": "JC-057-P03",
+    "unitRaw": "元",
+    "amount": "144",
+    "period": "半年",
+    "monthlyEquivalent": "24.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-057-P03-O03",
+    "planRowId": "JC-057-P03",
+    "unitRaw": "元",
+    "amount": "288",
+    "period": "年",
+    "monthlyEquivalent": "24.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-057-P04-O01",
+    "planRowId": "JC-057-P04",
+    "unitRaw": "元",
+    "amount": "60",
+    "period": "月",
+    "monthlyEquivalent": "60.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-057-P04-O02",
+    "planRowId": "JC-057-P04",
+    "unitRaw": "元",
+    "amount": "360",
+    "period": "半年",
+    "monthlyEquivalent": "60.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-057-P04-O03",
+    "planRowId": "JC-057-P04",
+    "unitRaw": "元",
+    "amount": "720",
+    "period": "年",
+    "monthlyEquivalent": "60.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-058-P01-O01",
+    "planRowId": "JC-058-P01",
+    "unitRaw": "元",
+    "amount": "26",
+    "period": "季",
+    "monthlyEquivalent": "8.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-058-P02-O01",
+    "planRowId": "JC-058-P02",
+    "unitRaw": "元",
+    "amount": "13.8",
+    "period": "月",
+    "monthlyEquivalent": "13.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-058-P03-O01",
+    "planRowId": "JC-058-P03",
+    "unitRaw": "元",
+    "amount": "19.8",
+    "period": "月",
+    "monthlyEquivalent": "19.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-058-P04-O01",
+    "planRowId": "JC-058-P04",
+    "unitRaw": "元",
+    "amount": "29.8",
+    "period": "月",
+    "monthlyEquivalent": "29.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-058-P05-O01",
+    "planRowId": "JC-058-P05",
+    "unitRaw": "元",
+    "amount": "58.8",
+    "period": "月",
+    "monthlyEquivalent": "58.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-058-P06-O01",
+    "planRowId": "JC-058-P06",
+    "unitRaw": "元",
+    "amount": "99.8",
+    "period": "月",
+    "monthlyEquivalent": "99.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-058-P07-O01",
+    "planRowId": "JC-058-P07",
+    "unitRaw": "元",
+    "amount": "43.9",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-058-P08-O01",
+    "planRowId": "JC-058-P08",
+    "unitRaw": "元",
+    "amount": "86.8",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-058-P09-O01",
+    "planRowId": "JC-058-P09",
+    "unitRaw": "元",
+    "amount": "158.8",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-058-P10-O01",
+    "planRowId": "JC-058-P10",
+    "unitRaw": "元",
+    "amount": "699.8",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-058-P11-O01",
+    "planRowId": "JC-058-P11",
+    "unitRaw": "元",
+    "amount": "1199.8",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-059-P01-O01",
+    "planRowId": "JC-059-P01",
+    "unitRaw": "元",
+    "amount": "6",
+    "period": "月",
+    "monthlyEquivalent": "6.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-059-P02-O01",
+    "planRowId": "JC-059-P02",
+    "unitRaw": "元",
+    "amount": "12",
+    "period": "月",
+    "monthlyEquivalent": "12.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-059-P03-O01",
+    "planRowId": "JC-059-P03",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-059-P04-O01",
+    "planRowId": "JC-059-P04",
+    "unitRaw": "元",
+    "amount": "40",
+    "period": "月",
+    "monthlyEquivalent": "40.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-059-P05-O01",
+    "planRowId": "JC-059-P05",
+    "unitRaw": "元",
+    "amount": "56",
+    "period": "月",
+    "monthlyEquivalent": "56.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-059-P06-O01",
+    "planRowId": "JC-059-P06",
+    "unitRaw": "元",
+    "amount": "80",
+    "period": "月",
+    "monthlyEquivalent": "80.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-059-P07-O01",
+    "planRowId": "JC-059-P07",
+    "unitRaw": "元",
+    "amount": "160",
+    "period": "月",
+    "monthlyEquivalent": "160.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-059-P08-O01",
+    "planRowId": "JC-059-P08",
+    "unitRaw": "元",
+    "amount": "70",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-059-P09-O01",
+    "planRowId": "JC-059-P09",
+    "unitRaw": "元",
+    "amount": "104",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-059-P10-O01",
+    "planRowId": "JC-059-P10",
+    "unitRaw": "元",
+    "amount": "138",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-059-P11-O01",
+    "planRowId": "JC-059-P11",
+    "unitRaw": "元",
+    "amount": "277",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-059-P12-O01",
+    "planRowId": "JC-059-P12",
+    "unitRaw": "元",
+    "amount": "556",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P01-O01",
+    "planRowId": "JC-060-P01",
+    "unitRaw": "美元",
+    "amount": "5.88",
+    "period": "月",
+    "monthlyEquivalent": "5.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P02-O01",
+    "planRowId": "JC-060-P02",
+    "unitRaw": "美元",
+    "amount": "9.88",
+    "period": "月",
+    "monthlyEquivalent": "9.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P03-O01",
+    "planRowId": "JC-060-P03",
+    "unitRaw": "美元",
+    "amount": "48.99",
+    "period": "月",
+    "monthlyEquivalent": "48.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P04-O01",
+    "planRowId": "JC-060-P04",
+    "unitRaw": "美元",
+    "amount": "93.99",
+    "period": "月",
+    "monthlyEquivalent": "93.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P05-O01",
+    "planRowId": "JC-060-P05",
+    "unitRaw": "美元",
+    "amount": "6.80",
+    "period": "月",
+    "monthlyEquivalent": "6.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P06-O01",
+    "planRowId": "JC-060-P06",
+    "unitRaw": "美元",
+    "amount": "11.29",
+    "period": "月",
+    "monthlyEquivalent": "11.29",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P07-O01",
+    "planRowId": "JC-060-P07",
+    "unitRaw": "美元",
+    "amount": "8.99",
+    "period": "月",
+    "monthlyEquivalent": "8.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P08-O01",
+    "planRowId": "JC-060-P08",
+    "unitRaw": "美元",
+    "amount": "14.9",
+    "period": "月",
+    "monthlyEquivalent": "14.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P09-O01",
+    "planRowId": "JC-060-P09",
+    "unitRaw": "美元",
+    "amount": "29.99",
+    "period": "月",
+    "monthlyEquivalent": "29.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P10-O01",
+    "planRowId": "JC-060-P10",
+    "unitRaw": "美元",
+    "amount": "135.99",
+    "period": "月",
+    "monthlyEquivalent": "135.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P11-O01",
+    "planRowId": "JC-060-P11",
+    "unitRaw": "美元",
+    "amount": "239",
+    "period": "月",
+    "monthlyEquivalent": "239.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P12-O01",
+    "planRowId": "JC-060-P12",
+    "unitRaw": "美元",
+    "amount": "34.99",
+    "period": "月",
+    "monthlyEquivalent": "34.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P13-O01",
+    "planRowId": "JC-060-P13",
+    "unitRaw": "美元",
+    "amount": "149.99",
+    "period": "月",
+    "monthlyEquivalent": "149.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P14-O01",
+    "planRowId": "JC-060-P14",
+    "unitRaw": "美元",
+    "amount": "279.99",
+    "period": "月",
+    "monthlyEquivalent": "279.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P15-O01",
+    "planRowId": "JC-060-P15",
+    "unitRaw": "美元",
+    "amount": "21",
+    "period": "月",
+    "monthlyEquivalent": "21.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P16-O01",
+    "planRowId": "JC-060-P16",
+    "unitRaw": "美元",
+    "amount": "59",
+    "period": "月",
+    "monthlyEquivalent": "59.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P17-O01",
+    "planRowId": "JC-060-P17",
+    "unitRaw": "美元",
+    "amount": "15",
+    "period": "月",
+    "monthlyEquivalent": "15.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P18-O01",
+    "planRowId": "JC-060-P18",
+    "unitRaw": "美元",
+    "amount": "49",
+    "period": "月",
+    "monthlyEquivalent": "49.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-060-P19-O01",
+    "planRowId": "JC-060-P19",
+    "unitRaw": "美元",
+    "amount": "89",
+    "period": "月",
+    "monthlyEquivalent": "89.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-061-P01-O01",
+    "planRowId": "JC-061-P01",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-061-P01-O02",
+    "planRowId": "JC-061-P01",
+    "unitRaw": "元",
+    "amount": "250",
+    "period": "年",
+    "monthlyEquivalent": "20.83",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-061-P02-O01",
+    "planRowId": "JC-061-P02",
+    "unitRaw": "元",
+    "amount": "45",
+    "period": "月",
+    "monthlyEquivalent": "45.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-061-P02-O02",
+    "planRowId": "JC-061-P02",
+    "unitRaw": "元",
+    "amount": "450",
+    "period": "年",
+    "monthlyEquivalent": "37.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-061-P03-O01",
+    "planRowId": "JC-061-P03",
+    "unitRaw": "元",
+    "amount": "85",
+    "period": "月",
+    "monthlyEquivalent": "85.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-061-P03-O02",
+    "planRowId": "JC-061-P03",
+    "unitRaw": "元",
+    "amount": "850",
+    "period": "年",
+    "monthlyEquivalent": "70.83",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-061-P04-O01",
+    "planRowId": "JC-061-P04",
+    "unitRaw": "元",
+    "amount": "160",
+    "period": "月",
+    "monthlyEquivalent": "160.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-061-P04-O02",
+    "planRowId": "JC-061-P04",
+    "unitRaw": "元",
+    "amount": "1600",
+    "period": "年",
+    "monthlyEquivalent": "133.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-061-P05-O01",
+    "planRowId": "JC-061-P05",
+    "unitRaw": "元",
+    "amount": "110",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-062-P01-O01",
+    "planRowId": "JC-062-P01",
+    "unitRaw": "元",
+    "amount": "297",
+    "period": "90天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-062-P02-O01",
+    "planRowId": "JC-062-P02",
+    "unitRaw": "元",
+    "amount": "327",
+    "period": "90天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-062-P03-O01",
+    "planRowId": "JC-062-P03",
+    "unitRaw": "元",
+    "amount": "357",
+    "period": "90天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P01-O01",
+    "planRowId": "JC-063-P01",
+    "unitRaw": "元",
+    "amount": "5",
+    "period": "月",
+    "monthlyEquivalent": "5.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P02-O01",
+    "planRowId": "JC-063-P02",
+    "unitRaw": "元",
+    "amount": "9",
+    "period": "月",
+    "monthlyEquivalent": "9.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P03-O01",
+    "planRowId": "JC-063-P03",
+    "unitRaw": "元",
+    "amount": "13",
+    "period": "月",
+    "monthlyEquivalent": "13.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P04-O01",
+    "planRowId": "JC-063-P04",
+    "unitRaw": "元",
+    "amount": "13.88",
+    "period": "月",
+    "monthlyEquivalent": "13.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P05-O01",
+    "planRowId": "JC-063-P05",
+    "unitRaw": "元",
+    "amount": "21.88",
+    "period": "月",
+    "monthlyEquivalent": "21.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P06-O01",
+    "planRowId": "JC-063-P06",
+    "unitRaw": "元",
+    "amount": "38.88",
+    "period": "月",
+    "monthlyEquivalent": "38.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P07-O01",
+    "planRowId": "JC-063-P07",
+    "unitRaw": "元",
+    "amount": "58.88",
+    "period": "月",
+    "monthlyEquivalent": "58.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P08-O01",
+    "planRowId": "JC-063-P08",
+    "unitRaw": "元",
+    "amount": "88.88",
+    "period": "月",
+    "monthlyEquivalent": "88.88",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P09-O01",
+    "planRowId": "JC-063-P09",
+    "unitRaw": "元",
+    "amount": "128",
+    "period": "月",
+    "monthlyEquivalent": "128.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P10-O01",
+    "planRowId": "JC-063-P10",
+    "unitRaw": "元",
+    "amount": "256",
+    "period": "月",
+    "monthlyEquivalent": "256.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P11-O01",
+    "planRowId": "JC-063-P11",
+    "unitRaw": "元",
+    "amount": "512",
+    "period": "月",
+    "monthlyEquivalent": "512.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P12-O01",
+    "planRowId": "JC-063-P12",
+    "unitRaw": "元",
+    "amount": "58.88",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P13-O01",
+    "planRowId": "JC-063-P13",
+    "unitRaw": "元",
+    "amount": "88.88",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P14-O01",
+    "planRowId": "JC-063-P14",
+    "unitRaw": "元",
+    "amount": "138.88",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P15-O01",
+    "planRowId": "JC-063-P15",
+    "unitRaw": "元",
+    "amount": "188.88",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P16-O01",
+    "planRowId": "JC-063-P16",
+    "unitRaw": "元",
+    "amount": "258.88",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P17-O01",
+    "planRowId": "JC-063-P17",
+    "unitRaw": "元",
+    "amount": "328",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-063-P18-O01",
+    "planRowId": "JC-063-P18",
+    "unitRaw": "元",
+    "amount": "648",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P01-O01",
+    "planRowId": "JC-064-P01",
+    "unitRaw": "元",
+    "amount": "95",
+    "period": "半年",
+    "monthlyEquivalent": "15.83",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P01-O02",
+    "planRowId": "JC-064-P01",
+    "unitRaw": "元",
+    "amount": "185",
+    "period": "年",
+    "monthlyEquivalent": "15.42",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P01-O03",
+    "planRowId": "JC-064-P01",
+    "unitRaw": "元",
+    "amount": "440",
+    "period": "三年",
+    "monthlyEquivalent": "12.22",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P02-O01",
+    "planRowId": "JC-064-P02",
+    "unitRaw": "元",
+    "amount": "32",
+    "period": "月",
+    "monthlyEquivalent": "32.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P02-O02",
+    "planRowId": "JC-064-P02",
+    "unitRaw": "元",
+    "amount": "90",
+    "period": "季",
+    "monthlyEquivalent": "30.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P02-O03",
+    "planRowId": "JC-064-P02",
+    "unitRaw": "元",
+    "amount": "345",
+    "period": "年",
+    "monthlyEquivalent": "28.75",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P02-O04",
+    "planRowId": "JC-064-P02",
+    "unitRaw": "元",
+    "amount": "888",
+    "period": "三年",
+    "monthlyEquivalent": "24.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P03-O01",
+    "planRowId": "JC-064-P03",
+    "unitRaw": "元",
+    "amount": "55",
+    "period": "月",
+    "monthlyEquivalent": "55.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P03-O02",
+    "planRowId": "JC-064-P03",
+    "unitRaw": "元",
+    "amount": "160",
+    "period": "季",
+    "monthlyEquivalent": "53.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P03-O03",
+    "planRowId": "JC-064-P03",
+    "unitRaw": "元",
+    "amount": "300",
+    "period": "半年",
+    "monthlyEquivalent": "50.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P03-O04",
+    "planRowId": "JC-064-P03",
+    "unitRaw": "元",
+    "amount": "538",
+    "period": "年",
+    "monthlyEquivalent": "44.83",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P03-O05",
+    "planRowId": "JC-064-P03",
+    "unitRaw": "元",
+    "amount": "860",
+    "period": "两年",
+    "monthlyEquivalent": "35.83",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P04-O01",
+    "planRowId": "JC-064-P04",
+    "unitRaw": "元",
+    "amount": "200",
+    "period": "月",
+    "monthlyEquivalent": "200.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P04-O02",
+    "planRowId": "JC-064-P04",
+    "unitRaw": "元",
+    "amount": "596",
+    "period": "季",
+    "monthlyEquivalent": "198.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P04-O03",
+    "planRowId": "JC-064-P04",
+    "unitRaw": "元",
+    "amount": "996",
+    "period": "半年",
+    "monthlyEquivalent": "166.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P05-O01",
+    "planRowId": "JC-064-P05",
+    "unitRaw": "元",
+    "amount": "79",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P06-O01",
+    "planRowId": "JC-064-P06",
+    "unitRaw": "元",
+    "amount": "188",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-064-P07-O01",
+    "planRowId": "JC-064-P07",
+    "unitRaw": "元",
+    "amount": "550",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-065-P01-O01",
+    "planRowId": "JC-065-P01",
+    "unitRaw": "元",
+    "amount": "99",
+    "period": "年",
+    "monthlyEquivalent": "8.25",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-066-P01-O01",
+    "planRowId": "JC-066-P01",
+    "unitRaw": "元",
+    "amount": "74.55",
+    "period": "31天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-066-P01-O02",
+    "planRowId": "JC-066-P01",
+    "unitRaw": "元",
+    "amount": "378",
+    "period": "186天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-066-P01-O03",
+    "planRowId": "JC-066-P01",
+    "unitRaw": "元",
+    "amount": "655.2",
+    "period": "372天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-066-P02-O01",
+    "planRowId": "JC-066-P02",
+    "unitRaw": "元",
+    "amount": "123.33",
+    "period": "31天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-066-P02-O02",
+    "planRowId": "JC-066-P02",
+    "unitRaw": "元",
+    "amount": "623.7",
+    "period": "186天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-066-P02-O03",
+    "planRowId": "JC-066-P02",
+    "unitRaw": "元",
+    "amount": "1157.52",
+    "period": "372天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-067-P01-O01",
+    "planRowId": "JC-067-P01",
+    "unitRaw": "元",
+    "amount": "185",
+    "period": "季",
+    "monthlyEquivalent": "61.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-067-P01-O02",
+    "planRowId": "JC-067-P01",
+    "unitRaw": "元",
+    "amount": "363",
+    "period": "半年",
+    "monthlyEquivalent": "60.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-067-P01-O03",
+    "planRowId": "JC-067-P01",
+    "unitRaw": "元",
+    "amount": "720",
+    "period": "年",
+    "monthlyEquivalent": "60.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-067-P02-O01",
+    "planRowId": "JC-067-P02",
+    "unitRaw": "元",
+    "amount": "114",
+    "period": "月",
+    "monthlyEquivalent": "114.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-067-P02-O02",
+    "planRowId": "JC-067-P02",
+    "unitRaw": "元",
+    "amount": "343",
+    "period": "季",
+    "monthlyEquivalent": "114.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-067-P02-O03",
+    "planRowId": "JC-067-P02",
+    "unitRaw": "元",
+    "amount": "681",
+    "period": "半年",
+    "monthlyEquivalent": "113.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-067-P02-O04",
+    "planRowId": "JC-067-P02",
+    "unitRaw": "元",
+    "amount": "1351",
+    "period": "年",
+    "monthlyEquivalent": "112.58",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-067-P03-O01",
+    "planRowId": "JC-067-P03",
+    "unitRaw": "元",
+    "amount": "219",
+    "period": "月",
+    "monthlyEquivalent": "219.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-067-P03-O02",
+    "planRowId": "JC-067-P03",
+    "unitRaw": "元",
+    "amount": "658",
+    "period": "季",
+    "monthlyEquivalent": "219.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-067-P03-O03",
+    "planRowId": "JC-067-P03",
+    "unitRaw": "元",
+    "amount": "1260",
+    "period": "半年",
+    "monthlyEquivalent": "210.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-067-P03-O04",
+    "planRowId": "JC-067-P03",
+    "unitRaw": "元",
+    "amount": "2426",
+    "period": "年",
+    "monthlyEquivalent": "202.17",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-067-P04-O01",
+    "planRowId": "JC-067-P04",
+    "unitRaw": "元",
+    "amount": "162",
+    "period": "年",
+    "monthlyEquivalent": "13.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P01-O01",
+    "planRowId": "JC-068-P01",
+    "unitRaw": "元",
+    "amount": "9.8",
+    "period": "10天",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P02-O01",
+    "planRowId": "JC-068-P02",
+    "unitRaw": "元",
+    "amount": "19.8",
+    "period": "月",
+    "monthlyEquivalent": "19.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P03-O01",
+    "planRowId": "JC-068-P03",
+    "unitRaw": "元",
+    "amount": "57.8",
+    "period": "季",
+    "monthlyEquivalent": "19.27",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P04-O01",
+    "planRowId": "JC-068-P04",
+    "unitRaw": "元",
+    "amount": "112.8",
+    "period": "半年",
+    "monthlyEquivalent": "18.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P05-O01",
+    "planRowId": "JC-068-P05",
+    "unitRaw": "元",
+    "amount": "208.8",
+    "period": "年",
+    "monthlyEquivalent": "17.40",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P06-O01",
+    "planRowId": "JC-068-P06",
+    "unitRaw": "元",
+    "amount": "30.8",
+    "period": "月",
+    "monthlyEquivalent": "30.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P07-O01",
+    "planRowId": "JC-068-P07",
+    "unitRaw": "元",
+    "amount": "89.8",
+    "period": "季",
+    "monthlyEquivalent": "29.93",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P08-O01",
+    "planRowId": "JC-068-P08",
+    "unitRaw": "元",
+    "amount": "175.8",
+    "period": "半年",
+    "monthlyEquivalent": "29.30",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P09-O01",
+    "planRowId": "JC-068-P09",
+    "unitRaw": "元",
+    "amount": "334.8",
+    "period": "年",
+    "monthlyEquivalent": "27.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P10-O01",
+    "planRowId": "JC-068-P10",
+    "unitRaw": "元",
+    "amount": "53.8",
+    "period": "月",
+    "monthlyEquivalent": "53.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P11-O01",
+    "planRowId": "JC-068-P11",
+    "unitRaw": "元",
+    "amount": "157.8",
+    "period": "季",
+    "monthlyEquivalent": "52.60",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P12-O01",
+    "planRowId": "JC-068-P12",
+    "unitRaw": "元",
+    "amount": "306.8",
+    "period": "半年",
+    "monthlyEquivalent": "51.13",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P13-O01",
+    "planRowId": "JC-068-P13",
+    "unitRaw": "元",
+    "amount": "581.8",
+    "period": "年",
+    "monthlyEquivalent": "48.48",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P14-O01",
+    "planRowId": "JC-068-P14",
+    "unitRaw": "元",
+    "amount": "16",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-068-P15-O01",
+    "planRowId": "JC-068-P15",
+    "unitRaw": "元",
+    "amount": "80",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-069-P01-O01",
+    "planRowId": "JC-069-P01",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-069-P02-O01",
+    "planRowId": "JC-069-P02",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "月",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-069-P02-O02",
+    "planRowId": "JC-069-P02",
+    "unitRaw": "元",
+    "amount": "67",
+    "period": "季",
+    "monthlyEquivalent": "22.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-069-P02-O03",
+    "planRowId": "JC-069-P02",
+    "unitRaw": "元",
+    "amount": "240",
+    "period": "年",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-069-P03-O01",
+    "planRowId": "JC-069-P03",
+    "unitRaw": "元",
+    "amount": "45",
+    "period": "月",
+    "monthlyEquivalent": "45.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-069-P04-O01",
+    "planRowId": "JC-069-P04",
+    "unitRaw": "元",
+    "amount": "85",
+    "period": "月",
+    "monthlyEquivalent": "85.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P01-O01",
+    "planRowId": "JC-070-P01",
+    "unitRaw": "元",
+    "amount": "90",
+    "period": "年",
+    "monthlyEquivalent": "7.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P02-O01",
+    "planRowId": "JC-070-P02",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "月",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P02-O02",
+    "planRowId": "JC-070-P02",
+    "unitRaw": "元",
+    "amount": "57",
+    "period": "季",
+    "monthlyEquivalent": "19.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P02-O03",
+    "planRowId": "JC-070-P02",
+    "unitRaw": "元",
+    "amount": "108",
+    "period": "半年",
+    "monthlyEquivalent": "18.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P02-O04",
+    "planRowId": "JC-070-P02",
+    "unitRaw": "元",
+    "amount": "190",
+    "period": "年",
+    "monthlyEquivalent": "15.83",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P03-O01",
+    "planRowId": "JC-070-P03",
+    "unitRaw": "元",
+    "amount": "40",
+    "period": "月",
+    "monthlyEquivalent": "40.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P03-O02",
+    "planRowId": "JC-070-P03",
+    "unitRaw": "元",
+    "amount": "114",
+    "period": "季",
+    "monthlyEquivalent": "38.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P03-O03",
+    "planRowId": "JC-070-P03",
+    "unitRaw": "元",
+    "amount": "216",
+    "period": "半年",
+    "monthlyEquivalent": "36.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P03-O04",
+    "planRowId": "JC-070-P03",
+    "unitRaw": "元",
+    "amount": "380",
+    "period": "年",
+    "monthlyEquivalent": "31.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P04-O01",
+    "planRowId": "JC-070-P04",
+    "unitRaw": "元",
+    "amount": "80",
+    "period": "月",
+    "monthlyEquivalent": "80.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P04-O02",
+    "planRowId": "JC-070-P04",
+    "unitRaw": "元",
+    "amount": "228",
+    "period": "季",
+    "monthlyEquivalent": "76.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P04-O03",
+    "planRowId": "JC-070-P04",
+    "unitRaw": "元",
+    "amount": "430",
+    "period": "半年",
+    "monthlyEquivalent": "71.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P04-O04",
+    "planRowId": "JC-070-P04",
+    "unitRaw": "元",
+    "amount": "767",
+    "period": "年",
+    "monthlyEquivalent": "63.92",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P05-O01",
+    "planRowId": "JC-070-P05",
+    "unitRaw": "元",
+    "amount": "150",
+    "period": "月",
+    "monthlyEquivalent": "150.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P05-O02",
+    "planRowId": "JC-070-P05",
+    "unitRaw": "元",
+    "amount": "428",
+    "period": "季",
+    "monthlyEquivalent": "142.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P05-O03",
+    "planRowId": "JC-070-P05",
+    "unitRaw": "元",
+    "amount": "810",
+    "period": "半年",
+    "monthlyEquivalent": "135.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P05-O04",
+    "planRowId": "JC-070-P05",
+    "unitRaw": "元",
+    "amount": "1440",
+    "period": "年",
+    "monthlyEquivalent": "120.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P06-O01",
+    "planRowId": "JC-070-P06",
+    "unitRaw": "元",
+    "amount": "5",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P07-O01",
+    "planRowId": "JC-070-P07",
+    "unitRaw": "元",
+    "amount": "10",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P08-O01",
+    "planRowId": "JC-070-P08",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P09-O01",
+    "planRowId": "JC-070-P09",
+    "unitRaw": "元",
+    "amount": "80",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P10-O01",
+    "planRowId": "JC-070-P10",
+    "unitRaw": "元",
+    "amount": "150",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P11-O01",
+    "planRowId": "JC-070-P11",
+    "unitRaw": "元",
+    "amount": "800",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-070-P12-O01",
+    "planRowId": "JC-070-P12",
+    "unitRaw": "元",
+    "amount": "1500",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-071-P01-O01",
+    "planRowId": "JC-071-P01",
+    "unitRaw": "元",
+    "amount": "273",
+    "period": "年",
+    "monthlyEquivalent": "22.75",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-071-P02-O01",
+    "planRowId": "JC-071-P02",
+    "unitRaw": "元",
+    "amount": "196",
+    "period": "半年",
+    "monthlyEquivalent": "32.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-071-P03-O01",
+    "planRowId": "JC-071-P03",
+    "unitRaw": "元",
+    "amount": "57.75",
+    "period": "月",
+    "monthlyEquivalent": "57.75",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-071-P04-O01",
+    "planRowId": "JC-071-P04",
+    "unitRaw": "元",
+    "amount": "435",
+    "period": "半年",
+    "monthlyEquivalent": "72.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-072-P01-O01",
+    "planRowId": "JC-072-P01",
+    "unitRaw": "元",
+    "amount": "16.9",
+    "period": "月",
+    "monthlyEquivalent": "16.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-072-P01-O02",
+    "planRowId": "JC-072-P01",
+    "unitRaw": "元",
+    "amount": "94.9",
+    "period": "半年",
+    "monthlyEquivalent": "15.82",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-072-P01-O03",
+    "planRowId": "JC-072-P01",
+    "unitRaw": "元",
+    "amount": "179.9",
+    "period": "年",
+    "monthlyEquivalent": "14.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-072-P02-O01",
+    "planRowId": "JC-072-P02",
+    "unitRaw": "元",
+    "amount": "24.9",
+    "period": "月",
+    "monthlyEquivalent": "24.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-072-P03-O01",
+    "planRowId": "JC-072-P03",
+    "unitRaw": "元",
+    "amount": "39.9",
+    "period": "月",
+    "monthlyEquivalent": "39.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-072-P04-O01",
+    "planRowId": "JC-072-P04",
+    "unitRaw": "元",
+    "amount": "1024.9",
+    "period": "月",
+    "monthlyEquivalent": "1024.90",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-073-P01-O01",
+    "planRowId": "JC-073-P01",
+    "unitRaw": "元",
+    "amount": "39",
+    "period": "月",
+    "monthlyEquivalent": "39.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-073-P02-O01",
+    "planRowId": "JC-073-P02",
+    "unitRaw": "元",
+    "amount": "58",
+    "period": "月",
+    "monthlyEquivalent": "58.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-073-P03-O01",
+    "planRowId": "JC-073-P03",
+    "unitRaw": "元",
+    "amount": "113",
+    "period": "月",
+    "monthlyEquivalent": "113.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-074-P01-O01",
+    "planRowId": "JC-074-P01",
+    "unitRaw": "元",
+    "amount": "105",
+    "period": "季",
+    "monthlyEquivalent": "35.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-074-P01-O02",
+    "planRowId": "JC-074-P01",
+    "unitRaw": "元",
+    "amount": "368",
+    "period": "年",
+    "monthlyEquivalent": "30.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-074-P02-O01",
+    "planRowId": "JC-074-P02",
+    "unitRaw": "元",
+    "amount": "135",
+    "period": "季",
+    "monthlyEquivalent": "45.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-074-P02-O02",
+    "planRowId": "JC-074-P02",
+    "unitRaw": "元",
+    "amount": "469",
+    "period": "年",
+    "monthlyEquivalent": "39.08",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P01-O01",
+    "planRowId": "JC-075-P01",
+    "unitRaw": "元",
+    "amount": "79",
+    "period": "季",
+    "monthlyEquivalent": "26.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P01-O02",
+    "planRowId": "JC-075-P01",
+    "unitRaw": "元",
+    "amount": "155",
+    "period": "半年",
+    "monthlyEquivalent": "25.83",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P01-O03",
+    "planRowId": "JC-075-P01",
+    "unitRaw": "元",
+    "amount": "300",
+    "period": "年",
+    "monthlyEquivalent": "25.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P02-O01",
+    "planRowId": "JC-075-P02",
+    "unitRaw": "元",
+    "amount": "39",
+    "period": "月",
+    "monthlyEquivalent": "39.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P02-O02",
+    "planRowId": "JC-075-P02",
+    "unitRaw": "元",
+    "amount": "110",
+    "period": "季",
+    "monthlyEquivalent": "36.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P02-O03",
+    "planRowId": "JC-075-P02",
+    "unitRaw": "元",
+    "amount": "210",
+    "period": "半年",
+    "monthlyEquivalent": "35.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P02-O04",
+    "planRowId": "JC-075-P02",
+    "unitRaw": "元",
+    "amount": "400",
+    "period": "年",
+    "monthlyEquivalent": "33.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P03-O01",
+    "planRowId": "JC-075-P03",
+    "unitRaw": "元",
+    "amount": "59",
+    "period": "月",
+    "monthlyEquivalent": "59.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P03-O02",
+    "planRowId": "JC-075-P03",
+    "unitRaw": "元",
+    "amount": "170",
+    "period": "季",
+    "monthlyEquivalent": "56.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P03-O03",
+    "planRowId": "JC-075-P03",
+    "unitRaw": "元",
+    "amount": "320",
+    "period": "半年",
+    "monthlyEquivalent": "53.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P03-O04",
+    "planRowId": "JC-075-P03",
+    "unitRaw": "元",
+    "amount": "600",
+    "period": "年",
+    "monthlyEquivalent": "50.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P04-O01",
+    "planRowId": "JC-075-P04",
+    "unitRaw": "元",
+    "amount": "79",
+    "period": "月",
+    "monthlyEquivalent": "79.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P04-O02",
+    "planRowId": "JC-075-P04",
+    "unitRaw": "元",
+    "amount": "220",
+    "period": "季",
+    "monthlyEquivalent": "73.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P04-O03",
+    "planRowId": "JC-075-P04",
+    "unitRaw": "元",
+    "amount": "420",
+    "period": "半年",
+    "monthlyEquivalent": "70.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P04-O04",
+    "planRowId": "JC-075-P04",
+    "unitRaw": "元",
+    "amount": "800",
+    "period": "年",
+    "monthlyEquivalent": "66.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P05-O01",
+    "planRowId": "JC-075-P05",
+    "unitRaw": "元",
+    "amount": "119",
+    "period": "月",
+    "monthlyEquivalent": "119.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P05-O02",
+    "planRowId": "JC-075-P05",
+    "unitRaw": "元",
+    "amount": "350",
+    "period": "季",
+    "monthlyEquivalent": "116.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P05-O03",
+    "planRowId": "JC-075-P05",
+    "unitRaw": "元",
+    "amount": "650",
+    "period": "半年",
+    "monthlyEquivalent": "108.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P06-O01",
+    "planRowId": "JC-075-P06",
+    "unitRaw": "元",
+    "amount": "366",
+    "period": "月",
+    "monthlyEquivalent": "366.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P06-O02",
+    "planRowId": "JC-075-P06",
+    "unitRaw": "元",
+    "amount": "880",
+    "period": "季",
+    "monthlyEquivalent": "293.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-075-P07-O01",
+    "planRowId": "JC-075-P07",
+    "unitRaw": "元",
+    "amount": "199",
+    "period": "年",
+    "monthlyEquivalent": "16.58",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-076-P01-O01",
+    "planRowId": "JC-076-P01",
+    "unitRaw": "元",
+    "amount": "8",
+    "period": "月",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-076-P02-O01",
+    "planRowId": "JC-076-P02",
+    "unitRaw": "元",
+    "amount": "12",
+    "period": "月",
+    "monthlyEquivalent": "12.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-076-P03-O01",
+    "planRowId": "JC-076-P03",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "月",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-076-P04-O01",
+    "planRowId": "JC-076-P04",
+    "unitRaw": "元",
+    "amount": "28",
+    "period": "月",
+    "monthlyEquivalent": "28.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-076-P05-O01",
+    "planRowId": "JC-076-P05",
+    "unitRaw": "元",
+    "amount": "36",
+    "period": "月",
+    "monthlyEquivalent": "36.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-076-P06-O01",
+    "planRowId": "JC-076-P06",
+    "unitRaw": "元",
+    "amount": "38",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-076-P07-O01",
+    "planRowId": "JC-076-P07",
+    "unitRaw": "元",
+    "amount": "72",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-076-P08-O01",
+    "planRowId": "JC-076-P08",
+    "unitRaw": "元",
+    "amount": "136",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-076-P09-O01",
+    "planRowId": "JC-076-P09",
+    "unitRaw": "元",
+    "amount": "228",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P01-O01",
+    "planRowId": "JC-077-P01",
+    "unitRaw": "元",
+    "amount": "8.8",
+    "period": "月",
+    "monthlyEquivalent": "8.80",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P01-O02",
+    "planRowId": "JC-077-P01",
+    "unitRaw": "元",
+    "amount": "25",
+    "period": "季",
+    "monthlyEquivalent": "8.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P01-O03",
+    "planRowId": "JC-077-P01",
+    "unitRaw": "元",
+    "amount": "50",
+    "period": "半年",
+    "monthlyEquivalent": "8.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P01-O04",
+    "planRowId": "JC-077-P01",
+    "unitRaw": "元",
+    "amount": "83",
+    "period": "年",
+    "monthlyEquivalent": "6.92",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P02-O01",
+    "planRowId": "JC-077-P02",
+    "unitRaw": "元",
+    "amount": "12.5",
+    "period": "月",
+    "monthlyEquivalent": "12.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P02-O02",
+    "planRowId": "JC-077-P02",
+    "unitRaw": "元",
+    "amount": "36",
+    "period": "季",
+    "monthlyEquivalent": "12.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P02-O03",
+    "planRowId": "JC-077-P02",
+    "unitRaw": "元",
+    "amount": "71",
+    "period": "半年",
+    "monthlyEquivalent": "11.83",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P02-O04",
+    "planRowId": "JC-077-P02",
+    "unitRaw": "元",
+    "amount": "135",
+    "period": "年",
+    "monthlyEquivalent": "11.25",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P03-O01",
+    "planRowId": "JC-077-P03",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "月",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P03-O02",
+    "planRowId": "JC-077-P03",
+    "unitRaw": "元",
+    "amount": "58",
+    "period": "季",
+    "monthlyEquivalent": "19.33",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P03-O03",
+    "planRowId": "JC-077-P03",
+    "unitRaw": "元",
+    "amount": "114",
+    "period": "半年",
+    "monthlyEquivalent": "19.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P03-O04",
+    "planRowId": "JC-077-P03",
+    "unitRaw": "元",
+    "amount": "216",
+    "period": "年",
+    "monthlyEquivalent": "18.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P04-O01",
+    "planRowId": "JC-077-P04",
+    "unitRaw": "元",
+    "amount": "45",
+    "period": "月",
+    "monthlyEquivalent": "45.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P04-O02",
+    "planRowId": "JC-077-P04",
+    "unitRaw": "元",
+    "amount": "132",
+    "period": "季",
+    "monthlyEquivalent": "44.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P04-O03",
+    "planRowId": "JC-077-P04",
+    "unitRaw": "元",
+    "amount": "256",
+    "period": "半年",
+    "monthlyEquivalent": "42.67",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P04-O04",
+    "planRowId": "JC-077-P04",
+    "unitRaw": "元",
+    "amount": "486",
+    "period": "年",
+    "monthlyEquivalent": "40.50",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P05-O01",
+    "planRowId": "JC-077-P05",
+    "unitRaw": "元",
+    "amount": "118",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P06-O01",
+    "planRowId": "JC-077-P06",
+    "unitRaw": "元",
+    "amount": "130",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-077-P07-O01",
+    "planRowId": "JC-077-P07",
+    "unitRaw": "元",
+    "amount": "210",
+    "period": "次",
+    "monthlyEquivalent": null,
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-078-P01-O01",
+    "planRowId": "JC-078-P01",
+    "unitRaw": "元",
+    "amount": "96",
+    "period": "年",
+    "monthlyEquivalent": "8.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-078-P02-O01",
+    "planRowId": "JC-078-P02",
+    "unitRaw": "元",
+    "amount": "20",
+    "period": "月",
+    "monthlyEquivalent": "20.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-078-P03-O01",
+    "planRowId": "JC-078-P03",
+    "unitRaw": "元",
+    "amount": "40",
+    "period": "月",
+    "monthlyEquivalent": "40.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-078-P04-O01",
+    "planRowId": "JC-078-P04",
+    "unitRaw": "元",
+    "amount": "100",
+    "period": "月",
+    "monthlyEquivalent": "100.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-078-P05-O01",
+    "planRowId": "JC-078-P05",
+    "unitRaw": "元",
+    "amount": "180",
+    "period": "月",
+    "monthlyEquivalent": "180.00",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P01-O01",
+    "planRowId": "JC-079-P01",
+    "unitRaw": "元",
+    "amount": "14.99",
+    "period": "月",
+    "monthlyEquivalent": "14.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P01-O02",
+    "planRowId": "JC-079-P01",
+    "unitRaw": "元",
+    "amount": "44.97",
+    "period": "季",
+    "monthlyEquivalent": "14.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P01-O03",
+    "planRowId": "JC-079-P01",
+    "unitRaw": "元",
+    "amount": "179.88",
+    "period": "年",
+    "monthlyEquivalent": "14.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P02-O01",
+    "planRowId": "JC-079-P02",
+    "unitRaw": "元",
+    "amount": "19.99",
+    "period": "月",
+    "monthlyEquivalent": "19.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P02-O02",
+    "planRowId": "JC-079-P02",
+    "unitRaw": "元",
+    "amount": "59.97",
+    "period": "季",
+    "monthlyEquivalent": "19.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P02-O03",
+    "planRowId": "JC-079-P02",
+    "unitRaw": "元",
+    "amount": "239.88",
+    "period": "年",
+    "monthlyEquivalent": "19.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P03-O01",
+    "planRowId": "JC-079-P03",
+    "unitRaw": "元",
+    "amount": "29.99",
+    "period": "月",
+    "monthlyEquivalent": "29.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P03-O02",
+    "planRowId": "JC-079-P03",
+    "unitRaw": "元",
+    "amount": "89.97",
+    "period": "季",
+    "monthlyEquivalent": "29.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P03-O03",
+    "planRowId": "JC-079-P03",
+    "unitRaw": "元",
+    "amount": "359.88",
+    "period": "年",
+    "monthlyEquivalent": "29.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P04-O01",
+    "planRowId": "JC-079-P04",
+    "unitRaw": "元",
+    "amount": "39.99",
+    "period": "月",
+    "monthlyEquivalent": "39.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P04-O02",
+    "planRowId": "JC-079-P04",
+    "unitRaw": "元",
+    "amount": "119.97",
+    "period": "季",
+    "monthlyEquivalent": "39.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P04-O03",
+    "planRowId": "JC-079-P04",
+    "unitRaw": "元",
+    "amount": "467.88",
+    "period": "年",
+    "monthlyEquivalent": "38.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P05-O01",
+    "planRowId": "JC-079-P05",
+    "unitRaw": "元",
+    "amount": "55.99",
+    "period": "月",
+    "monthlyEquivalent": "55.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P05-O02",
+    "planRowId": "JC-079-P05",
+    "unitRaw": "元",
+    "amount": "167.97",
+    "period": "季",
+    "monthlyEquivalent": "55.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P05-O03",
+    "planRowId": "JC-079-P05",
+    "unitRaw": "元",
+    "amount": "671.88",
+    "period": "年",
+    "monthlyEquivalent": "55.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P06-O01",
+    "planRowId": "JC-079-P06",
+    "unitRaw": "元",
+    "amount": "95.99",
+    "period": "月",
+    "monthlyEquivalent": "95.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P06-O02",
+    "planRowId": "JC-079-P06",
+    "unitRaw": "元",
+    "amount": "287.97",
+    "period": "季",
+    "monthlyEquivalent": "95.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  },
+  {
+    "offerId": "JC-079-P06-O03",
+    "planRowId": "JC-079-P06",
+    "unitRaw": "元",
+    "amount": "1151.88",
+    "period": "年",
+    "monthlyEquivalent": "95.99",
+    "priceStatus": "source_quote",
+    "sourceTags": "资料已批准入库"
+  }
+]

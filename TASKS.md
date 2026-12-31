@@ -1,0 +1,17 @@
+# TASKS｜全周期任务台账（Phase 00 – Phase 07）
+
+| taskId | 阶段 | 依赖 | 实际产物路径 | 输入版本 | 状态 | 验收命令与证据 | 下一步 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| T-00 | Phase 00 | 无 | `.gitignore`, `.node-version`, `package.json`, `package-lock.json`, `tsconfig.json` | V5.0 / C1.0 | `PASS` | C1 素材 19/19 SHA-256 通过；10 份源资料登记至 `private/evidence/source-inventory.json` | — |
+| T-01 | Phase 01 | T-00 | `scripts/data-import.mjs`, `scripts/data-validate.mjs`, `scripts/data-audit.mjs`, `data/approved/*.json`, `DATA-AUDIT.md` | 品牌库 V5.0 + 4 份知识库 V4.1 | `PASS` | `npm run data:validate`（17/17 PASS；79/34/45/560/544/716/14/23/34/6836/876 精确对账） | 人工复核 14 条双值冲突 |
+| T-02 | Phase 01 | T-01 | `scripts/research-recalculate.mjs`, `data/approved/research-summary.json`, `docs/research/route-mentions/index.md` | 品牌库 V5.0 第 13 区 | `PASS` | `npm run research:recalculate`（28/27/11/40/41/42，差异 0） | 取得授权网络后执行研究三实测 |
+| T-03 | Phase 02 | T-00 | `docs/.vitepress/config.mts`, `docs/.vitepress/theme/**` | C1.0 视觉参考图与令牌 | `PASS` | `npm run check` & `npm run build:preview`（0 错误，C1 简白主题原创实现） | — |
+| T-04 | Phase 03 | T-01, T-03 | `docs/guides/airport-lines/index.md` | 公开技术标准 + 复算数据 | `PASS` | `npm run content:count`（23,291 去重有效汉字 ≥ 10,000，15/15 章节完整） | — |
+| T-05 | Phase 03 | T-03 | `docs/topics/*/index.md`（24 篇）, `docs/articles/*/index.md`（3 篇） | `topics.csv` + V5.0 规范 | `PASS` | `npm run content:audit`（0 `**` 残留，0 重复 `<h2>`，24 专题与 3 文章全部达标） | — |
+| T-06 | Phase 03 | T-01, T-03 | `docs/clients/**`（总览+6 平台+28 详情）, `docs/brands/**`, `docs/free/`, `docs/software/`, `docs/ai/` | 5 份业务知识库 | `PASS` | `npm run links:audit`（5 频道 + 28 客户端 + 光速云主档 0 断链 0 孤页） | — |
+| T-07 | Phase 04 | T-01 | `scripts/keywords-expand-v50.mjs`, `scripts/keywords-benchmark-dual.mjs`, `private/keywords/*`, `private/reports/KEYWORD-BENCHMARK-{50K,120K}.json`, `KEYWORD-LAYER-COVERAGE.csv`, `STRATEGIC-TERM-COVERAGE.csv` | 10 份授权资产 + V5.0 扩容规范 | `PASS` | `npm run keywords:audit`（122,400 词 / 8/8 方向 / 22/22 战略词 / 62 聚类 / 0 虚构指标）& `npm run keywords:benchmark`（50K 152ms / 120K 337ms 双规模 PASS） | 人工抽审 400 样本并导入授权 GSC/Bing 数据 |
+| T-08 | Phase 04 | T-07 | `scripts/serp-import.mjs`, `scripts/serp-diff.mjs`, `scripts/growth-weekly.mjs` | 私有 SERP 规范 | `NOT_RUN`（缺授权快照） | 离线接口与空表已初始化，单测验证用例 9–12 通过 | 导入授权分市场 SERP 后复跑 |
+| T-09 | Phase 05 | T-03 | `src/lib/domain.ts`, `EvidenceChecklistTool.vue`, `CostCalculatorTool.vue`, `PeakLoggerTool.vue`, `FullSearchPanel.vue` | V5.0 工具规范 | `PASS` | `npm test`（20 项强制核心用例全部 PASS） | — |
+| T-10 | Phase 06 | T-04..T-09 | `scripts/postbuild.mjs`, `scripts/search-index.mjs`, `scripts/seo-audit.mjs`, `scripts/privacy-audit.mjs`, `scripts/v50-audit-suite.mjs`, `scripts/release-check.mjs`, `docs/topics/{iepl-vs-iplc,direct-vs-relay,isp-guide,node-regions}/`, `docs/brands/conflicts/` | 私有预览构建产物 + 5 新建入口 | `PASS` | `INDEXABLE=false npm run release:check`（14/14 PASS；90 页 / 81 FAQ 0 错位 / 3,810 实链 / 219,997 汉字 / 0 隐私与哨兵泄漏） | — |
+| T-11 | Phase 06 | T-10 | `scripts/test-e2e.mjs`, `scripts/visual-audit.mjs`, `screenshots/*.png` | 真浏览器 6 视口 | `PASS` | `npm run test:e2e`（0 console error, 0 overflow, 29 路由 200/404 达标, Pagefind 12/12 PASS, no-JS PASS）& `npm run visual:audit` | 真人逐项视觉终审 |
+| T-12 | Phase 07 | T-11 | `APACHE-DEPLOY.md`, `deploy/apache/.htaccess`, `scripts/build-production.mjs`, `scripts/pack-private.mjs`, `private-release/jichangxianlu-v5.0-src.zip` | 私有交付规范 | `PASS`（本地交付） / `BLOCKED`（正式上线） | 生产构建闸门拦截有效；纯净源码 ZIP 生成并校验 SHA-256 | 待人工审批后另行授权部署 |
